@@ -1,0 +1,959 @@
+\documentclass[aspectratio=169]{beamer}
+
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{dsfont}
+\usepackage{tikz}
+\usepackage{cleveref}
+\usepackage{bm}
+\usepackage{adjustbox}
+\usepackage{subcaption}
+\usepackage{multirow}
+\usepackage{animate}
+
+\newcommand{\I}[1]{\mathds{1}_{\left\lbrace #1 \right\rbrace}}
+\newcommand{\pr}[1]{\mathrm{Pr} \left\lbrace #1 \right\rbrace} 
+\newcommand{\ddx}[2]{\frac{\partial #1}{\partial #2}}
+
+\newcommand{\G}{\mathcal{G}}
+\newcommand{\N}{\mathcal{N}}
+\newcommand{\V}{\mathcal{V}}
+\newcommand{\E}{\mathcal{E}}
+\newcommand{\Z}{\mathcal{Z}}
+\newcommand{\M}{\mathcal{M}}
+\newcommand{\In}{\mathcal{I}}
+\newcommand{\Out}{\mathcal{O}}
+\newcommand{\uf}{u_\mathrm{f}}
+
+\newcommand{\Er}{\mathcal{E}_{\mathrm{r}}}
+\newcommand{\Es}{\mathcal{E}_{\mathrm{s}}}
+\newcommand{\Eh}{\mathcal{E}_{\mathrm{h}}}
+
+\newcommand{\D}{\mathcal{D}}
+\newcommand{\edit}[1]{{\color{black} #1}}
+
+\DeclareMathOperator{\proj}{\mathrm{Proj}}
+\DeclareMathOperator*{\argmin}{\mathrm{arg}\min}
+\DeclareMathOperator*{\argmax}{\mathrm{arg}\max}
+
+\newtheorem{proposition}{Proposition}
+
+\usepackage{tikz}
+\usetikzlibrary{
+    positioning,   % For "right=of", "below=of"
+    arrows.meta,   % For arrow styles
+    shapes.arrows  % For callouts
+}\usetikzlibrary{positioning}
+\DeclareMathOperator{\med}{med}
+\newcommand{\hr}{\hrule height 0.5pt} % For a thin horizontal rule
+
+%--------------------------------------------------------------------
+\title{Analysis of Throughput Properties of a Max-pressure Based Ramp Metering Control}
+\author{
+    \href{mailto:barma017@umn.edu}{Simanta Barman$^a$},
+    \href{mailto:afarabi@ncsu.edu}{Abdullah Al Farabi$^b$},
+    \href{mailto:mlevin@umn.edu}{Michael W. Levin$^a$} and
+    \href{mailto:ahajbab@ncsu.edu}{Ali Hajbabaie$^b$}
+}
+
+\institute[Affiliation]{a. University of Minnesota \and b. North Carolina State University}
+\date[Oct 2025]{October 2025}
+
+
+\begin{document}
+
+\begin{frame}
+  \titlepage
+\end{frame}
+
+
+% \begin{frame}{Motivation \& Problem Statement}
+%   \textbf{Motivation}
+%   \begin{itemize}
+%     \item Peak‑period freeway congestion causes large delays, stops and emissions.
+%     \item Practical ramp metering must be decentralized, robust, and computationally light.
+%   \end{itemize}
+  
+%   \pause
+
+%   \vspace{2mm}
+%   \textbf{Problem statement}
+%     Design a decentralized ramp metering policy that 
+%     \begin{enumerate}
+%         \item[(i)] has provable performance guarantees.
+%         \item[(ii)] is locally implementable, and
+%         \item[(iii)] outperforms existing methods in simulation.
+%     \end{enumerate}
+% \end{frame}
+
+% \begin{frame}
+%     \Large
+%     \centering
+%     A maximum throughput ramp metering control for multi-class traffic of
+%     heterogeneous autonomy
+% \end{frame}
+
+\begin{frame}{Introduction}
+    \footnotesize
+  \begin{columns}[t]
+    \begin{column}{0.6\textwidth}
+      \textbf{What is Ramp Metering?}
+      \begin{itemize}
+        \item Traffic signals at on-ramps
+        \item Regulate vehicle entry onto freeways ({\color{red}$\downarrow$ congestion})
+        \item Manage merge interactions ({\color{red}$\downarrow$ crashes})
+      \end{itemize}
+
+    \vspace{1cm}
+    \textbf{Benefits\footnotemark[1]:}
+    \begin{enumerate}
+        \item Travel time: 25{,}121 hours saved annually.
+        \item Accidents: 26\% reduction ($\approx 1{,}040$ fewer crashes/year).
+        \item Emissions: 
+        \begin{itemize}
+            \item Net annual savings of $1{,}160$ tons
+            \item $\approx\$4$ million in benefit value.
+        \end{itemize}
+        \item Annual total benefit: \$40 million (vs. no metering).
+    \end{enumerate}
+
+  \end{column}
+
+  \begin{column}{0.4\textwidth}
+    \begin{figure}[hbt!]
+      \centering
+        \animategraphics[loop,autoplay,width=1\textwidth]{30}{figs/intro-}{0}{264}
+        % \animategraphics[loop,autoplay,width=1\textwidth]{1}{figs/intro-}{0}{2}
+      \caption{Ramp Metering on Freeway On-Ramp\footnotemark[2]}
+      \label{fig:ramp_metering}
+    \end{figure}
+    \end{column}
+  \end{columns}
+
+  \footnotetext[1]{\tiny Cambridge Systematics, 2001. MnDOT report (\url{https://www.dot.state.mn.us/rampmeter/finalreport.html})}
+  \footnotetext[2]{\tiny Road Guy Rob YouTube channel (\url{https://www.youtube.com/watch?v=30uzZRSVxXQ})}
+\end{frame}
+
+
+\begin{frame}{Motivation}
+    \footnotesize
+        % \begin{column}{0.5\textwidth}
+        \begin{figure}
+            \centering
+                % \includegraphics[width=0.8\textwidth]{figs/meter-}
+                \animategraphics[loop,autoplay,width=0.5\textwidth]{30}{figs/meter-}{0}{98}
+                % \animategraphics[loop,autoplay,width=0.5\textwidth]{1}{figs/meter-}{0}{2}
+            \caption{Shockwave Formation due to Poor Merge Coordination\footnotemark[1]}
+            \label{fig:meter}
+        \end{figure}
+        \footnotetext[1]{\tiny Road Guy Rob YouTube channel (\url{https://www.youtube.com/watch?v=30uzZRSVxXQ})}
+            
+        % \end{column}
+    % \end{columns}
+
+  \textbf{The Need for Optimal Control}
+  \begin{itemize}
+    \item Sub-optimal metering can worsen congestion or create excessive on-ramp queues
+    \item Must balance mainline flow efficiency with ramp queue management
+    \item Need systematic approach with performance guarantees
+  \end{itemize}
+\end{frame}
+
+
+\begin{frame}{Network Representation \& Notations}
+  Consider the freeway network $\G=(\V,\E)$:
+  % \vspace{-0.8cm}
+  \begin{figure}
+    \centering
+    \begin{tikzpicture}[ node/.style={circle, draw, minimum size=18pt, inner sep=0pt, thick}, scale=1.0 ]
+      % Nodes
+      \node[node] (v1) at (0,0) {$v_1$};
+      \node[node] (v2) at (4.5,0) {$v_2$};
+      \node[node] (v3) at (9,0) {$v_3$};
+      \node[] (v4) at (13.5,0) {$\cdots$};
+      \node[node] (ramp) at (1.5,-2.5) {$r$};
+      \node[node] (exit) at (12,2.5) {$e$};
+      
+      % Legend/Notation box on the right
+      \node[font=\small, align=left, draw, fill=white, rounded corners, inner sep=2pt] at (3, 2) {
+        \begin{tabular}{@{}l@{ }l@{}}
+        %   $\G=(\V,\E)$ & Directed network \\[0.5mm]
+          $\Er, \Eh, \Es$ & On-ramp, Freeway, Off-ramp \\[0.5mm]
+        %   $\E=\Er\cup\Eh\cup\Es$ & Full set of links \\[0.5mm]
+          $\E_+=\Er\cup\{\Eh[1]\}$ & Entry links \\[0.5mm]
+          $\E_o=\Eh\setminus\{\Eh[1]\}$ & Internal freeway \\[0.5mm]
+          $\Gamma^-(v), \Gamma^+(v)$ & Incoming/outgoing links \\[0.5mm]
+        %   $\M=\bigcup_{v}\M_v$ & Turning movements
+        \end{tabular}
+      };
+      
+      % Freeway links (CTM)
+      \draw[->, very thick, blue] (v1) -- node[above, font=\small, yshift=1mm] {$\Eh[1]$} (v2);
+      \draw[->, very thick, blue] (v2) -- node[above, font=\small, yshift=1mm] {$\Eh[2]$} (v3);
+      \draw[->, very thick, blue] (v3) -- node[above, font=\small, yshift=1mm] {$\Eh[3]$} (v4);
+      
+      % On-ramp (PQ)
+      % \draw[->, very thick, red] (ramp) -- node[below, font=\small, yshift=-1mm] {$\delta$} (v2);
+      \draw[->, very thick, red] (ramp) -- (v2);
+      
+      % Off-ramp (PQ)
+      \draw[->, very thick, orange] (v3) -- (exit);
+      
+      % Annotations
+      % \node[font=\small, text=blue, align=center] at (2.25, -0.8) {\textbf{CTM}\\(freeway)};
+      % \node[font=\small, text=red, align=center] at (0.5, -3.2) {\textbf{PQ}\\(on-ramp)};
+      % \node[font=\small, text=orange, align=center] at (13.5, 3.2) {\textbf{PQ}\\(off-ramp)};
+      
+      % Gamma notation
+      \node[font=\scriptsize, align=center, draw, fill=white, rounded corners] at (5, -1.5) 
+        {$\Gamma^-(v_2) = \{\Eh[1], \Er[1]\}$\\$\Gamma^+(v_2) = \{\Eh[2]\}$};
+      
+      \node[font=\scriptsize, align=center, draw, fill=white, rounded corners] at (9, -1.5) 
+        {$\Gamma^-(v_3) = \{\Eh[2]\}$\\$\Gamma^+(v_3) = \{\Eh[3], \Es[1]\}$};
+      
+      % Internal freeway links box
+      \draw[dashed, thick, purple, rounded corners] (3.8, -0.7) rectangle (14.1, 0.7);
+      \node[font=\scriptsize, text=purple] at (8.8, -0.9) {$\E_o$: Internal freeway};
+      
+    \end{tikzpicture}
+    % \vspace{2mm}
+    \caption{Freeway network showing merge (at $v_2$) and diverge (at $v_3$)}
+  \end{figure}
+  
+%   \vspace{-2mm}
+%   \begin{itemize}
+%     \item \textbf{PQ links (on/off-ramps)} – $\Er \cup \Es$: capture entry/exit delay; simplifies stability proofs.
+%     \item \textbf{CTM links (freeways)} – $\Eh$: model density, shockwaves, spillback; Markov property enables Foster–Lyapunov proof.
+%   \end{itemize}
+\end{frame}
+
+
+
+
+
+%--------------------------------------------------------------------
+\begin{frame}{Queue Dynamics of Turning Movements}
+  For each turning movement $(a,b)\in\M$, define the \emph{move occupancy} or \emph{queue length}:
+  $$x_{ab}(t)=\text{\# vehicles in link $a$ waiting to move to }b.$$
+
+  \pause
+
+  \textbf{Queue Dynamics:}
+  \begin{align}
+    x_{ab}(t+1) &= x_{ab}(t)+d_a(t)\,P_{ab}(t)-y_{ab}(t)
+    &&\forall\, a\in\E_+,~ b\in\Out(a),\\
+    x_{ab}(t+1) &= x_{ab}(t)+
+      \sum_{z\in\In(a)} y_{za}(t)\,P_{ab}(t)-y_{ab}(t)
+    &&\forall\, a\in\E_o\cup\Es,~ b\in\Out(a).
+  \end{align}
+
+  where $d_a(t)$ is exogenous demand, $P_{ab}(t)$ is turning proportion, and $y_{ab}(t)$ is executed flow.
+\end{frame}
+%--------------------------------------------------------------------
+
+%--------------------------------------------------------------------
+% \begin{frame}{Movement Flow Dynamics}
+%   At node $v$, the flow $y_{ab}(t)$ for $(a, b) \in M_v$ is:
+%   \begin{align}
+%     y_{ab}(t) = \begin{cases}
+%       \min \left\lbrace S_{a}(t), R_{b}(t) \right\rbrace &
+%       \text{if } |\Gamma^-(v)| = |\Gamma^+(v)| = 1 \\
+%       \phi \cdot P_{ab}(t) \cdot S_{a}(t) & 
+%       \text{if } 1 = |\Gamma^-(v)| < |\Gamma^+(v)| \\
+%       y_{ab}^\text{m}(t) &  
+%       \text{if } |\Gamma^-(v)| > |\Gamma^+(v)| = 1
+%     \end{cases}
+%   \end{align}
+
+%   \textbf{Sending flow:}
+%   \begin{align}
+%     S_{ab}(t) = \begin{cases}
+%       \min \left\lbrace \delta_{ab}(t) \cdot q_a, x_{ab}(t) \right\rbrace & \text{if } a \in \Er \\
+%       \min \left\lbrace q_a, x_{ab}(t) \right\rbrace & \text{if } a \in \Eh
+%     \end{cases}
+%   \end{align}
+
+%   \textbf{Receiving flow:}
+%   \begin{align}
+%     R_b(t) = \begin{cases}
+%       q_b & \text{if } b \in \Es \\
+%       \min \left\lbrace q_b, \dfrac{w}{\uf} \left[ N_b - x_b(t) \right] \right\rbrace & \text{if } b \in \Eh
+%     \end{cases}
+%   \end{align}
+
+%   where $\delta_{ab}(t) \in [\underline{\delta}, 1]$ is the ramp metering rate.
+% \end{frame}
+%--------------------------------------------------------------------
+
+
+%--------------------------------------------------------------------
+\begin{frame}{Markov Chain and Stability}
+  The queuing model can be written as:
+  \begin{align}
+    x(t + 1) = g_{\delta}(x(t), h(d(t), P(t)))
+  \end{align}
+  
+  Since $d(t)$ and $P(t)$ are i.i.d., the system is a \textbf{Markov chain}.
+
+  Since $g_{\delta}$ depends on policy $\delta$, we have a \textbf{Markov
+  decision process (MDP)}.
+
+  \pause
+
+  \vspace{2mm}
+  \begin{definition}[Stability]
+    \label{stability}
+    The network is stable if there exists $\kappa < \infty$ such that
+    \begin{align}
+      \lim\limits_{T \rightarrow \infty} \dfrac{1}{T} \sum\limits_{t=1}^T 
+      \sum\limits_{a \in \Er} \sum\limits_{b \in \mathcal{O}(a)} 
+      E \left\lbrace x_{ab}(t) \right\rbrace \leq \kappa 
+    \end{align} 
+    % which implies positive recurrence of the Markov chain.
+  \end{definition}
+
+  Stable control ensures bounded queues by serving all entering demand.
+\end{frame}
+%--------------------------------------------------------------------
+
+%--------------------------------------------------------------------
+\begin{frame}{Stable Demand Region}
+  The stable demand region is:
+\begin{align}
+    \mathcal{D} = \Big\{ \bar{\mathbf d} :\ 
+    \underbrace{\bar{\mathbf f}=\bar{\mathbf d}\,\bar P}_{\substack{\text{flow} \\ \text{conservation}}}
+    \ \wedge\ 
+    \underbrace{\exists\,\bar\delta_{ab}\in[\underline\delta,1]\ \text{s.t.}\ 
+      \bar f_a\bar P_{ab}\le\bar\delta_{ab}C_{ab}\ \forall\,a\in\Eh\cup\Er,\ b\in\Out(a)}_
+      {\substack{\text{feasible ramp metering allocation}}}
+     \Big\}.
+  \end{align}
+
+  \pause
+
+  \begin{theorem} \label{mainT2}
+    No ramp metering control can stabilize the network if $\mathbf{\bar{d}} \notin \mathcal{D}$.
+  \end{theorem}
+  \begin{proof}[Proof sketch]
+    When $\bar{\bm{d}} \notin \D$, for at least one on-ramp link $a \in \E_r, b \in \Out(a)$
+    we have:
+    \begin{align}
+      E \left\lbrace x_{ab}(t+1) - x_{ab}(t) \right\rbrace = \bar{f}_a \bar{P}_{ab} - \bar{\delta}_{ab} C_{ab} > 0
+    \end{align}
+    Average demand exceeds capacity. System is overloaded and cannot be stabilized.
+  \end{proof}
+\end{frame}
+%--------------------------------------------------------------------
+
+%--------------------------------------------------------------------
+\begin{frame}{Lyapunov Drift}
+  We use the Lyapunov function:
+  \begin{align}
+    V(x(t)) = \sum\limits_{a \in \E_+} \sum\limits_{b \in \mathcal{O}(a)} 
+    \left[ \alpha_{ab} x_{ab}(t)^2 + \sum\limits_{(c, d) \in \Phi_{ab}} 
+    \dfrac{\alpha_{cd}}{C_{cd}} x_{ab}(t) x_{cd}(t)^2 \right]
+  \end{align}
+  
+  where $\Phi_{ab}$ contains movements on routes sharing with $(a,b)$.
+
+  \pause
+
+  \textbf{Lyapunov drift:}
+  \begin{align}
+    \Delta V(t) = E \left\lbrace V(x(t + 1)) - V(x(t)) \mid x(t) \right\rbrace
+  \end{align}
+
+  We found that the drift can be upper bounded by:
+  \begin{align}
+    \Delta V \leq D + E\left\lbrace \beta(t) \mid x(t) \right\rbrace
+  \end{align}
+
+  where control affects only $\beta(t)$ through $y_{ab}(t)$.
+\end{frame}
+%--------------------------------------------------------------------
+
+%--------------------------------------------------------------------
+\begin{frame}{Maximum-Pressure Ramp Metering (MPR)}
+  To minimize Lyapunov drift, we maximize weighted flow:
+  \begin{align}
+    \bm{\delta}^*(t) = \argmax\limits_{y(t) \text{ feasible}} \sum\limits_{r \in \E_r} 
+    \sum\limits_{b \in \mathcal{O}(r)} \sum\limits_{a \in \mathcal{I}(b)} 
+    y_{ab}(t) W_{ab}(t)
+  \end{align}
+  \textbf{Key property:} Control is separable: each ramp meter can be controlled independently.\\[10pt]
+
+  \pause
+  \textbf{Weight function:}
+  \begin{align}
+    W_{ab}(t) = \omega_{ab}(t) - \sum\limits_{c \in \mathcal{O}(b)} \omega_{bc}(t) \bar{P}_{bc}
+  \end{align}
+  
+  where
+  \begin{align}
+    \omega_{ab}(t) = \begin{cases}
+      \alpha_{ab} x_{ab}(t) & \forall a \in \E_+\\
+      \dfrac{\alpha_{ab} x_{ab}(t)}{C_{ab}} \left( \sum\limits_{(i, j) \in \Psi_{ab}} x_{ij}(t) \right) & \forall a \in \E_o
+    \end{cases}
+  \end{align}
+
+  Here, $C_{ab} = \max \left\lbrace q_a, q_b \right\rbrace$ and $\Psi_{ab}$
+  contains movements that share routes with $(a,b)$. 
+  
+\end{frame}
+%--------------------------------------------------------------------
+
+% %--------------------------------------------------------------------
+% \begin{frame}{Example Network}
+%   \begin{figure}
+%     \centering
+%     \begin{tikzpicture}[node/.style={circle, draw, minimum size=18pt, inner sep=0pt}]
+%       \node[node] (ramp) at (0,-3) {$r$};
+%       \node[node] (node1) at (-2,0) {$a$};
+%       \node[node] (node2) at (3,0) {$b$};
+%       \node[node] (node3) at (8,0) {$c$};
+      
+%       \draw[->] (ramp) -- node[right] {Link $i$} (node2);
+%       \draw[->] (node1) -- node[above] {Link $i'$} (node2);
+%       \draw[->] (node2) -- node[above] {Link $j$} (node3);
+%     \end{tikzpicture}
+%     \caption{Simple merge network}
+%   \end{figure}
+
+%   \textbf{Objective for this merge:}
+%   \begin{align}
+%     \max\limits_{\delta(t)} y_{ij}(\delta, t) W_{ij}(t) + y_{i'j}(\delta, t) W_{i'j}(t)
+%   \end{align}
+% \end{frame}
+%--------------------------------------------------------------------
+
+
+% \begin{frame}{Traffic Flow Dynamics}
+%   \begin{figure}
+%     \centering
+%     \begin{tikzpicture}[node/.style={circle, draw, minimum size=10pt, inner sep=0pt}, scale=0.8]
+%       % Nodes
+%       \node[node] (v1) at (0,0) {$v_1$};
+%       \node[node] (v2) at (5,0) {$v_2$};
+%       \node[node] (v3) at (10,0) {$v_3$};
+%       \node[node] (v4) at (15,0) {$v_4$};
+%       \node[node] (ramp) at (2,-3) {$r$};
+%       \node[node] (exit) at (13,-3) {$e$};
+      
+%       % Freeway links
+%       \draw[->, very thick, blue] (v1) -- node[above, align=center,
+%       font=\scriptsize] {$S_{a_1}(t) =
+%       \min\{q_{a_1}, x_{a_1}(t)\}$\\[0.5mm] $R_{a_1}(t) = \min\left\{q_{a_1},
+%       \frac{w}{u_f}[N_{a_1} - x_{a_1}(t)]\right\}$\\[1mm]Link $a_1$} (v2);
+      
+%       \draw[->, very thick, blue] (v2) -- node[below, align=center,
+%       font=\scriptsize] {Link $a_2$\\[1mm] $S_{a_2}(t) =
+%       \min\{q_{a_2}, x_{a_2}(t)\}$\\[0.5mm] $R_{a_2}(t) = \min\left\{q_{a_2},
+%       \frac{w}{u_f}[N_{a_2} - x_{a_2}(t)]\right\}$} (v3);
+      
+%       \draw[->, very thick, blue] (v3) -- node[above, align=center,
+%       font=\scriptsize] {$S_{a_3}(t) =
+%       \min\{q_{a_3}, x_{a_3}(t)\}$\\[0.5mm] $R_{a_3}(t) = \min\left\{q_{a_3},
+%       \frac{w}{u_f}[N_{a_3} - x_{a_3}(t)]\right\}$\\[1mm]  Link $a_3$} (v4);
+      
+%       % On-ramp (45 degree angle)
+%       \draw[->, very thick, red] (ramp) -- node[left, align=left,
+%       font=\scriptsize, xshift=-2mm, yshift=-1mm] {On-ramp $r$\\[1mm] $S_r(t) =
+%       \min\{\delta_r(t) \cdot q_r, x_r(t)\}$} (v2);
+      
+%       % Off-ramp (45 degree angle)
+%       \draw[->, very thick, orange] (v3) -- node[right, align=left,
+%       font=\scriptsize, xshift=1mm, yshift=1mm] {Off-ramp $e$\\[1mm]$R_e(t) = q_e$} (exit);
+      
+%     \end{tikzpicture}
+%     \caption{Freeway network with sending and receiving flows for each link}
+%   \end{figure}
+  
+%   \vspace{1mm}
+%     {\footnotesize where $\delta_{ab}(t) \in [\underline{\delta}, 1]$ is ramp metering rate, $q$ is capacity, $w$ is congestion wave speed, $u_f$ is free-flow speed}
+
+%   {\footnotesize \textbf{Parameters:} $q$ = capacity, $x(t)$ = number of vehicles, $N$ = jam density, $\delta_r(t)$ = ramp metering rate, $w$ = congestion wave speed, $u_f$ = free-flow speed}
+% \end{frame}
+
+
+% \begin{frame}{Optimization Problem at a Merge}
+%   \begin{columns}[t]
+%     \column{0.36\textwidth}
+%     \begin{figure}
+%       \centering
+%       \begin{tikzpicture}[node/.style={circle, draw, minimum size=18pt, inner sep=0pt}, scale=0.8]
+%         \node[node] (ramp) at (0,-2.5) {$1$};
+%         \node[node] (node1) at (-2,0) {$0$};
+%         \node[node] (node2) at (2,0) {$2$};
+%         \node[node] (node3) at (6,0) {$3$};
+       
+%         \draw[->, thick, red] (ramp) -- node[left, font=\tiny] {ramp}
+%         node[right, align=left, font=\tiny, xshift=1mm] {$S_{ab}(\delta, t) =
+%         \min \{ x_{ab}(t), \delta_{ab}(t) q_{a} \}$} (node2);
+        
+%         \draw[->, thick, blue] (node1) -- node[below, font=\tiny, yshift=-1mm]
+%         {highway} node[above, align=center, font=\tiny, yshift=1mm]
+%         {$S_{a'b}(t) =$\\$\min \{ x_{a'b}(t), q_{a'} \}$} (node2);
+        
+%         \draw[->, thick, blue] (node2) -- node[below, font=\tiny] {$b$}
+%         node[above, align=center, font=\tiny, yshift=1mm] {$R_b(t) = $\\$\min
+%         \left\{ q_b, \dfrac{w}{u_f} ( N_b - x_b(t) ) \right\}$} (node3);
+        
+%         \node[font=\scriptsize, text=red] at (0, -3.3) {$\delta_{ab}(t)$ controlled};
+%       \end{tikzpicture}
+%     %   \vspace{-2mm}
+%       \caption{\small Merge scenario}
+%     \end{figure}
+
+%     \hspace{5mm}
+%     \column{0.5\textwidth}
+%     \begin{subequations}
+%     \begin{align}
+%       \max \qquad & y_{ab}(t) W_{ab}(t) + y_{a'b}(t) W_{a'b}(t) \\
+%       \text{s.t.} \qquad & y_{ab}(t) = \text{med} \left\lbrace \lambda_1^{ab}(t), \lambda_2^{ab}(t), \lambda_3^{ab}(t) \right\rbrace \\
+%       & y_{a'b}(t) = R_b(t) - y_{ab}(t) \\
+%       & \lambda_1^{ab}(t) = \dfrac{\delta_{ab}(t) q_a}{\delta_{ab}(t) q_a+q_{a'}} \cdot R_b(t) \\
+%       & \lambda_2^{ab}(t) = R_b(t) - \min \left\lbrace x_{a'b}(t), q_{a'} \right\rbrace \\
+%       & \lambda_3^{ab}(t) = \min \left\lbrace x_{ab}(t), \delta_{ab}(t) q_{a} \right\rbrace \\
+%       & \delta_{ab}(t) \in [\underline{\delta}, 1]
+%     \end{align}
+%     \end{subequations}
+    
+%   \end{columns}
+% \end{frame}
+
+% \begin{frame}{Congested Merge: Flow Allocation}
+% \small
+%   \textbf{Congestion condition:} When $S_{ab}(t) + S_{a'b}(t) > R_b(t)$, total outflow is constrained:
+%   \begin{equation}
+%       y_{ab}(t) + y_{a'b}(t) = R_b(t)
+%   \end{equation}
+  
+%   \pause
+%   \textbf{Three allocation cases:}
+%   \begin{enumerate}
+%       \item \textbf{Proportional Flow:} Both links queued $\Rightarrow$ allocate proportionally to capacities
+%       \begin{equation}
+%           y_{ab} = \frac{\delta_a \cdot q_a}{\delta \cdot q_a + q_{a'}} R_b, \qquad 
+%           y_{a'b} = R_b - y_{ab}
+%       \end{equation}
+
+%       \pause
+      
+%       \item \textbf{On-ramp Constrained:} 
+%     %   On-ramp sends all available flow, freeway takes remainder
+%       $S_{ab} < \frac{\delta_a \cdot q_a}{\delta \cdot q_a + q_{a'}} R_b$ (on-ramp has less than its proportional share)
+%       \begin{equation}
+%           y_{ab} = S_{ab}, \qquad y_{a'b} = R_b - S_{ab}
+%       \end{equation}
+%       \pause
+      
+%       \item \textbf{Freeway Constrained:}
+%     %   Freeway sends all available flow, on-ramp takes remainder
+%       $S_{a'b} < \frac{q_{a'}}{q_a \cdot \delta_a + q_{a'}} R_b$ (freeway has less than its proportional share)
+%       \begin{equation}
+%           y_{a'b} = S_{a'b}, \qquad y_{ab} = R_b - S_{a'b}
+%       \end{equation}
+%   \end{enumerate}
+%       \pause
+  
+%   \textbf{Unified representation:} These three cases are captured by a single median function:
+%   \begin{equation}
+%       y_{ab}(t) = \mathrm{med} \left\{ \dfrac{\delta_a \cdot q_{a}}{\delta_a \cdot q_a + q_{a'}} \cdot R_b(t),\; R_b(t) - S_{a'b}(t), \; S_{ab}(t) \right\} 
+%   \end{equation}
+% \end{frame}
+
+
+
+
+% \begin{frame}{Congested Merge: Flow Allocation}
+%   \begin{columns}[t]
+%     \column{0.48\textwidth}
+%     \textbf{When} $S_{ab}(t) + S_{a'b}(t) > R_b(t)$:
+%     \begin{equation*}
+%         \psi_{ab}(t) + \psi_{a'b}(t) = R_b(t)
+%     \end{equation*}
+    
+%     \vspace{2mm}
+%     \textbf{Three allocation cases:}
+    
+%     \vspace{1mm}
+%     \begin{enumerate}
+%         \item \textbf{Proportional:} Both queued
+%         \begin{equation*}
+%             \psi_{ab} = \frac{q_a}{q_a + q_{a'}} R_b, \quad 
+%             \psi_{a'b} = \frac{q_{a'}}{q_a + q_{a'}} R_b
+%         \end{equation*}
+        
+%         \vspace{2mm}
+%         \item \textbf{On-ramp constrained:} 
+%         \begin{equation*}
+%             \psi_{ab} = S_{ab}, \quad \psi_{a'b} = R_b - S_{ab}
+%         \end{equation*}
+        
+%         \vspace{2mm}
+%         \item \textbf{Freeway constrained:}
+%         \begin{equation*}
+%             \psi_{a'b} = S_{a'b}, \quad \psi_{ab} = R_b - S_{a'b}
+%         \end{equation*}
+%     \end{enumerate}
+    
+%     \vspace{3mm}
+%     \textbf{Unified median function:}
+%     \begin{equation*}
+%         \psi_{ab}(t) = \mathrm{med} \left\{ S_{ab}, R_b - S_{a'b}, \dfrac{q_{a} R_b}{q_a + q_{a'}} \right\}
+%     \end{equation*}
+    
+%     \column{0.52\textwidth}
+%     \begin{figure}
+%       \centering
+%       \begin{tikzpicture}[scale=0.9]
+%         % Axes
+%         \draw[->] (0,0) -- (6,0) node[right] {$S_{a'b}(t)$};
+%         \draw[->] (0,0) -- (0,5) node[above] {$S_{ab}(t)$};
+        
+%         % Receiving capacity line
+%         \draw[thick, blue] (0,4.5) -- (4.5,0) node[below right, font=\small] {$R_b(t)$};
+        
+%         % Proportional line
+%         \draw[thick, red, dashed] (0,0) -- (3,3) node[above right, font=\scriptsize] {Proportional\\$\frac{q_a}{q_{a'}}$};
+        
+%         % Regions
+%         \node[font=\small, align=center, text=orange] at (1, 3.5) {\textbf{On-ramp}\\[-1mm]\textbf{constrained}};
+%         \node[font=\small, align=center, text=purple] at (4, 1) {\textbf{Freeway}\\[-1mm]\textbf{constrained}};
+%         \node[font=\small, align=center, text=red] at (2.2, 2.2) {\textbf{Both}\\[-1mm]\textbf{queued}};
+        
+%         % Points
+%         \fill[orange] (0.8, 3.7) circle (2pt);
+%         \fill[purple] (3.7, 0.8) circle (2pt);
+%         \fill[red] (2.5, 2.5) circle (2pt);
+        
+%         % Shaded region (congested)
+%         \fill[blue!10, opacity=0.3] (0,4.5) -- (4.5,0) -- (0,0) -- cycle;
+        
+%         % Arrows showing allocation
+%         \draw[->, thick, orange] (0.8, 3.7) -- (0.8, 0.8) node[midway, right, font=\tiny] {$\psi_{ab}=S_{ab}$};
+%         \draw[->, thick, purple] (3.7, 0.8) -- (0.8, 0.8) node[midway, below, font=\tiny] {$\psi_{a'b}=S_{a'b}$};
+%         \draw[->, thick, red] (2.5, 2.5) -- (1.5, 1.5) node[near end, below right, font=\tiny] {proportional};
+        
+%       \end{tikzpicture}
+%       \caption{Flow allocation in state space $(S_{a'b}, S_{ab})$}
+%     \end{figure}
+%   \end{columns}
+% \end{frame}
+
+
+\begin{frame}{Optimization Problem at a Merge}
+  \begin{columns}[t]
+    \column{0.38\textwidth}
+    \begin{figure}
+      \centering
+      \begin{tikzpicture}[node/.style={circle, draw, minimum size=12pt, inner sep=0pt}, scale=0.85]
+        \node[node] (ramp) at (0,-2.5) {$1$};
+        \node[node] (node1) at (-2.2,0) {$0$};
+        \node[node] (node2) at (2,0) {$2$};
+        \node[node] (node3) at (6,0) {$3$};
+       
+        \draw[->, thick, red] (ramp) -- node[left, font=\scriptsize] {} 
+        node[right, align=left, font=\footnotesize, xshift=1mm] {
+          $S_{ab}(\delta, t) =\min \{ x_{ab}(t),\delta_{ab}(t) q_{a} \}$
+        } node[above] {$a$} (node2);
+       
+        \draw[->, thick, blue] (node1) -- node[below, font=\scriptsize, yshift=-1mm] {} 
+        node[above, align=left, font=\footnotesize, yshift=1mm] {
+          $S_{a'b}(t) =$\\
+          $\min \{ x_{a'b}(t), q_{a'} \}$
+        } node[below] {$a'$} (node2);
+       
+        \draw[->, thick, blue] (node2) -- node[below, font=\scriptsize] {} 
+        node[above, align=left, font=\footnotesize, yshift=1mm] {
+          $R_b(t) = $\\
+          $\min \left\{ q_b, \dfrac{w}{u_f} ( N_b - x_b(t) ) \right\}$
+        } node[below] {$b$} (node3);
+       
+        \node[font=\scriptsize, text=red, align=center] at (0, -3.3) {Control: $\delta_{ab}(t)$};
+        
+        % Link labels
+        % \node[font=\scriptsize, text=red] at (-0.5, -1.5) {on-ramp};
+        % \node[font=\scriptsize, text=blue] at (-2.2, -0.7) {freeway};
+      \end{tikzpicture}
+      \caption{\small Merge scenario with flows}
+    \end{figure}
+    
+    \pause
+    \column{0.05\textwidth}
+    ~
+    
+    \column{0.55\textwidth}
+    \begin{subequations}
+    \begin{align}
+      \max \quad & y_{ab}(t) W_{ab}(t) + y_{a'b}(t) W_{a'b}(t) \\[1mm]
+      \text{s.t.} \quad & y_{ab}(t) = \text{med} \left\{ \lambda_1^{ab}, \lambda_2^{ab}, \lambda_3^{ab} \right\} \\[1mm]
+      & y_{a'b}(t) = R_b(t) - y_{ab}(t) \\[1mm]
+      & \lambda_1^{ab} = \dfrac{\delta_{ab} q_a}{\delta_{ab} q_a+q_{a'}} \cdot R_b \\[1mm]
+      & \lambda_2^{ab} = R_b - \min \left\{ x_{a'b}, q_{a'} \right\} \\[1mm]
+      & \lambda_3^{ab} = \min \left\{ x_{ab}, \delta_{ab} q_{a} \right\} \\[1mm]
+      & \delta_{ab}(t) \in [\underline{\delta}, 1]
+    \end{align}
+    \end{subequations}
+    
+    {\footnotesize where $R_b(t) = \min \left\{ q_b, \frac{w}{u_f} ( N_b - x_b(t) ) \right\}$}
+  \end{columns}
+\end{frame}
+
+
+% %--------------------------------------------------------------------
+% \begin{frame}{Optimization Problem at a Merge}
+%   \begin{subequations}
+%   \begin{align}
+%     \max \qquad & y_{ab}(t) W_{ab}(t) + y_{a'b}(t) W_{a'b}(t) \\
+%     \text{s.t.} \qquad & y_{ab}(t) = \text{med} \left\lbrace \lambda_1^{ab}(t), \lambda_2^{ab}(t), \lambda_3^{ab}(t) \right\rbrace \\
+%     & y_{a'b}(t) = R_b(t) - y_{ab}(t) \\
+%     & \lambda_1^{ab}(t) = \dfrac{\delta_{ab}(t) q_a}{\delta_{ab}(t) q_a+q_{a'}} \cdot R_b(t) \\
+%     & \lambda_2^{ab}(t) = R_b(t) - \min \left\lbrace x_{a'b}(t), q_{a'} \right\rbrace \\
+%     & \lambda_3^{ab}(t) = \min \left\lbrace x_{ab}(t), \delta_{ab}(t) q_{a} \right\rbrace \\
+%     & \delta_{ab}(t) \in [\underline{\delta}, 1]
+%   \end{align}
+%   \end{subequations}
+
+%   where $R_b(t) = \min \left\lbrace q_b, \dfrac{w}{\uf} \left( N_b - x_b(t) \right) \right\rbrace$.
+% \end{frame}
+
+% %--------------------------------------------------------------------
+% \begin{frame}{Network with Flow Details}
+%   \begin{figure}
+%     \centering
+%     \begin{tikzpicture}[node/.style={circle, draw, minimum size=18pt, inner sep=0pt}]
+%       \node[node] (ramp) at (0,-3) {$r$};
+%       \node[node] (node1) at (-3,0) {$a$};
+%       \node[node] (node2) at (3,0) {$b$};
+%       \node[node] (node3) at (10,0) {$c$};
+      
+%       \draw[->] (ramp) -- node[left] {$i$} node[right, align=left, font=\tiny] {$S_{ij}(\delta, t) = \min \{ x_{ij}(t), \delta_{i} q_{i} \}$} (node2);
+%       \draw[->] (node1) -- node[below] {$i'$} node[above, align=center, font=\tiny] {$S_{i'j}(t) = \min \{ x_{i'j}(t), q_{i'} \}$} (node2);
+%       \draw[->] (node2) -- node[below] {$j$} node[above, align=center, font=\tiny] {$R_j(t) = \min \left\lbrace q_j, \dfrac{w}{u_f} \left( N_j - x_j(t) \right) \right\rbrace$} (node3);
+%     \end{tikzpicture}
+%     \caption{Network with sending and receiving flows}
+%   \end{figure}
+% \end{frame}
+%--------------------------------------------------------------------
+
+
+
+%--------------------------------------------------------------------
+
+\begin{frame}{Stability Guarantee}
+  Under MPR control with $\mathbf{\bar{d}} \in \mathcal{D}^o$ (interior of stable region):
+  \begin{align}
+    \lim\limits_{T \rightarrow \infty} \dfrac{1}{T} \sum\limits_{t=1}^T \sum\limits_{a \in \E_+} \sum\limits_{b \in \mathcal{O}(a)} E\{x_{ab}(t)\} \leq \dfrac{D}{2 \epsilon \eta - \hat{D}} < \infty
+  \end{align}
+  This implies the network is stable but for a slightly smaller feasible demand region.
+  
+  \pause
+  \textbf{New feasible demand region:}
+  \begin{align}
+    \mathcal{D}^o = \left\lbrace \mathbf{\bar{\bm{d}}}: (\bar{\bm{f}}= \bar{\bm{d}} P) \wedge \left(\exists \bar{\delta} \in [\underline{\delta}, 1] \text{ s.t. } \bar{f}_a \bar{P}_{ab}
+    < \bar{\delta}_{ab} C_{ab} - \dfrac{\hat{D}}{2 \eta} ~\forall a \in \Eh \cup \Er, b \in \mathcal{O}(a)
+    \right) \right\rbrace
+  \end{align}
+  
+  \pause
+  \textbf{Shrinkage analysis:}
+  \begin{itemize}
+    \item Assuming $< 80\%$ vehicles exit on average (very conservative assumption), maximum shrinkage is only \textbf{0.84\%}
+    \item Realistic freeway-to-freeway turn proportions are typically $> 20\%$ $\Rightarrow$ shrinkage $< 0.84\%$
+    \item \textbf{Example:} If theoretical max throughput = 2500 veh/hr, MPR serves 2479 veh/hr
+    % \item \textbf{Conclusion:} Given the theoretical stability guarantee, this shrinkage is negligible for practical applications
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Case studies \& Experimental Scenarios}
+  \begin{figure}
+    \centering
+    \begin{subfigure}{0.47\textwidth}
+      \centering
+      \includegraphics[width=\linewidth]{./figure/Bayshore Freeway_Details.png}
+      \caption{Freeway Facility 1: Bayshore, San Mateo (1 mi)}
+      \label{fig:SanMateo}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.47\textwidth}
+      \centering
+      \includegraphics[width=\linewidth]{./figure/I40_Freeway_Details_ADJUSTED.png}
+      \caption{Freeway Facility 2: I-40, Raleigh (20 mi)}
+      \label{fig:I40}
+    \end{subfigure}
+    \caption{Case study locations}
+  \end{figure}
+\end{frame}
+
+\begin{frame}{Experimental Setup}    
+  \textbf{Simulation platform:} PTV VISSIM; control logic implemented in the model.
+
+  \textbf{Scenarios tested}
+  \begin{itemize}
+    \item No Metering: baseline (ramps open).
+    \item ALINEA: local feedback ($K_R = 70$, bounded by $r_{\min}/r_{\max}$).
+    \item MPR: proposed method.
+    \item MPC: centralized MILP benchmark.
+  \end{itemize}
+
+  \textbf{Facility summaries \& measures}
+  \begin{itemize}
+    \item Facility 1: 1-mile NB segment, 5 mainline lanes, 2 on-ramps (213 m, 290 m).
+    \item Facility 2: 20-mile freeway, 19 on-ramps, 16 off-ramps, mainly 3 lanes, calibrated to DOT data.
+    \item Performance metrics: throughput, avg delay, avg speed, stops, total travel time (reported per scenario).
+  \end{itemize}
+\end{frame}
+
+%--------------------------------------------------------------------
+\begin{frame}{Numerical Results: Setup}
+    \footnotesize
+  Three demand patterns tested to evaluate performance under congestion:
+  
+  \begin{figure}[h]
+    \centering
+    \begin{subfigure}{0.45\textwidth}
+      \centering
+      \includegraphics[width=\linewidth]{./figure/MainlineDemand.png}
+      \caption{Mainline demand patterns}
+      \label{fig:MainlineDemandPatterns}
+    \end{subfigure}
+    \begin{subfigure}{0.475\textwidth}
+      \centering
+      \includegraphics[width=\linewidth]{./figure/ONR_demand.png}
+      \caption{On-ramp demand patterns}
+      \label{fig:OnRampDemandPattern}
+    \end{subfigure}
+    \caption{Demand patterns for testing}
+  \end{figure}
+  \begin{itemize}
+    \item Pattern 1: Gradual increase, crosses capacity, then decreases
+    \item Pattern 2: Similar to Pattern 1, longer high-demand duration
+    \item Pattern 3: Fairly constant demand around 2000 veh/h/ln
+  \end{itemize}
+\end{frame}
+%--------------------------------------------------------------------
+\begin{frame}{Results: MPR vs No Metering and ALINEA}
+    \footnotesize
+  \begin{table}[h!]
+    \caption{Freeway Performance Measures (Facility 1: 1-mile segment)}
+    \centering
+    \begin{adjustbox}{width=\textwidth}
+    \begin{tabular}{|c|c|c|c|c|}
+      \hline
+      Demand & Scenario & Avg delay (s/veh) & Avg Speed (mph) & Upstream speed (mph) \\
+      \hline
+      \multirow{3}{*}{Pattern 1} & No Metering & 51.9 & 47.9 & 41.9 \\
+       & ALINEA & 47.6 & 49.0 & 42.9 \\
+       & MPR & 36.3 & 53.2 & 48.7 \\
+      \hline
+      \multirow{3}{*}{Pattern 2} & No Metering & 41.6 & 50.9 & 41.8 \\
+       & ALINEA & 31.0 & 54.1 & 46.2 \\
+       & MPR & 18.3 & 59.8 & 53.6 \\
+      \hline
+      \multirow{3}{*}{Pattern 3} & No Metering & 29.7 & 51.4 & 33.4 \\
+       & ALINEA & 23.3 & 55.2 & 44.0 \\
+       & MPR & 19.1 & 58.0 & 62.5 \\
+      \hline
+    \end{tabular}
+    \end{adjustbox}
+  \end{table}
+
+  \textbf{Key findings:}
+  \begin{itemize}
+    \item MPR achieves 24-56\% delay reduction vs No Metering
+    \item 11-17\% higher average speeds
+    \item 16-87\% improvement in upstream mainline speeds
+    % \item Highest throughput across all patterns
+  \end{itemize}
+\end{frame}
+
+%--------------------------------------------------------------------
+% \begin{frame}{Results: MPR vs No Metering and ALINEA}
+%   \begin{table}[h!]
+%     \caption{Freeway Performance Measures (Facility 1: 1-mile segment)}
+%     \centering
+%     \begin{adjustbox}{width=\textwidth}
+%     \begin{tabular}{|c|c|c|c|c|c|}
+%       \hline
+%       Demand & Scenario & Avg delay (s/veh) & Avg Speed (mph) & Upstream speed (mph) & Throughput (veh) \\
+%       \hline
+%       \multirow{3}{*}{Pattern 1} & No Metering & 51.9 & 47.9 & 41.9 & 28,094 \\
+%        & ALINEA & 47.6 & 49.0 & 42.9 & 28,283 \\
+%        & MPR & 36.3 & 53.2 & 48.7 & 28,317 \\
+%       \hline
+%       \multirow{3}{*}{Pattern 2} & No Metering & 41.6 & 50.9 & 41.8 & 26,565 \\
+%        & ALINEA & 31.0 & 54.1 & 46.2 & 26,538 \\
+%        & MPR & 18.3 & 59.8 & 53.6 & 26,565 \\
+%       \hline
+%       \multirow{3}{*}{Pattern 3} & No Metering & 29.7 & 51.4 & 33.4 & 31,007 \\
+%        & ALINEA & 23.3 & 55.2 & 44.0 & 30,918 \\
+%        & MPR & 19.1 & 58.0 & 62.5 & 30,726 \\
+%       \hline
+%     \end{tabular}
+%     \end{adjustbox}
+%   \end{table}
+
+%   \textbf{Key findings:}
+%   \begin{itemize}
+%     \item MPR achieves 24-56\% delay reduction vs No Metering
+%     \item 11-17\% higher average speeds
+%     \item 16-87\% improvement in upstream mainline speeds
+%     % \item Highest throughput across all patterns
+%   \end{itemize}
+% \end{frame}
+%--------------------------------------------------------------------
+
+%--------------------------------------------------------------------
+\begin{frame}{Results: MPR vs MPC-based Control}
+  \footnotesize
+  \begin{table}[htbp]
+    \caption{Traffic Performance: 6-hour Peak Period Simulation (Facility 2: 20-mile freeway)}
+    \centering
+    \begin{adjustbox}{width=\textwidth}
+    \begin{tabular}{|l|l|c|c|c|c|c|}
+      \hline
+      \textbf{Segment} & \textbf{Measure} & \textbf{No Meter} & \textbf{ALINEA} & \textbf{MPC} & \textbf{MPR} & \textbf{\% diff} \\
+      \hline
+      \multirow{5}{*}{Freeway} 
+        & Throughput (veh)          & 20,637 & 20,726 & 20,788 & 20,832 & +0.21 \\
+        & Avg Delay (s/veh)         & 96.09 & 93.90 & 86.87 & 86.30 & -0.66 \\
+        & Avg Stops (stops/veh)     & 4.39  & 4.35  & 3.78  & 3.76  & -0.53 \\
+        & Avg Speed (mph)           & 30.20 & 30.60 & 31.90 & 32.10 & +0.63 \\
+        & Total Travel Time (h)     & 1,968  & 1,944  & 1,865  & 1,861  & -0.21 \\
+      \hline
+      \multirow{4}{*}{On-ramps} 
+        & Avg Delay (s/veh)         & 45.01 & 45.20 & 47.32 & 47.57 & +0.53 \\
+        & Avg Stops (stops/veh)     & 5.78  & 5.75  & 6.01  & 6.00  & -0.17 \\
+        & Avg Speed (mph)           & 15.90 & 15.90 & 15.40 & 15.30 & -0.65 \\
+        & Total Travel Time (h)     & 200   & 200   & 206   & 207   & +0.49 \\
+      \hline
+    \end{tabular}
+    \end{adjustbox}
+  \end{table}
+
+  \textbf{Key findings:}
+  \begin{itemize}
+    \item MPR matches/outperforms centralized MPC (+0.21\% throughput)
+    \item \textbf{Decentralized} MPR vs \textbf{centralized} MPC (2-min horizon, 6-sec updates)
+    \item Significantly lower computational requirements for real-world deployment
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Conclusions}
+  \footnotesize
+  \begin{itemize}
+    \item Practical advantages: local implementation, low computation, decentralized
+    \item Provable stability for demands within the interior feasible region \(\mathcal{D}^o\)
+    \item Shrinkage vs. \(\mathcal{D}\) is negligible in practice.
+    \item Strong empirical performance: lower delay, higher speeds and throughput vs No Metering / ALINEA
+    \item MPR matches or slightly outperforms centralized MPC with significantly lower computational requirements
+  \end{itemize}
+
+  \vfill
+  {\Huge \centerline{Thank you!}}
+\end{frame}
+%--------------------------------------------------------------------
+
+\end{document}

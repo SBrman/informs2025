@@ -1,0 +1,3025 @@
+PWD i:\mpramp\informs_slides
+INPUT C:\Users\Simanta Barman\AppData\Local\MiKTeX\miktex\data\le\pdftex\pdflatex.fmt
+INPUT i:\mpramp\informs_slides\slides2.tex
+OUTPUT slides2.log
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamer.cls
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamer.cls
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasemodes.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasemodes.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\etoolbox\etoolbox.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\etoolbox\etoolbox.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasedecode.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasedecode.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\iftex\iftex.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\iftex\iftex.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbaseoptions.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbaseoptions.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\graphics\keyval.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\graphics\keyval.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\hyperref\hyperref.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\geometry\geometry.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\geometry\geometry.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\iftex\ifvtex.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\iftex\ifvtex.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\geometry\geometry.cfg
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\geometry\geometry.cfg
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\geometry\geometry.cfg
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\pgf\math\pgfmath.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\pgf\math\pgfmath.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\pgf\utilities\pgfrcs.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\pgf\utilities\pgfrcs.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\utilities\pgfutil-common.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\utilities\pgfutil-latex.def
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\utilities\pgfrcs.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\utilities\pgfrcs.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\utilities\pgfrcs.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\pgf.revision.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\pgf.revision.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\pgf\utilities\pgfkeys.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\pgf\utilities\pgfkeys.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\utilities\pgfkeys.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\utilities\pgfkeys.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\utilities\pgfkeys.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\utilities\pgfkeyslibraryfiltered.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\math\pgfmath.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\math\pgfmath.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\math\pgfmath.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\math\pgfmathutil.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\math\pgfmathparser.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\math\pgfmathfunctions.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\math\pgfmathfunctions.basic.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\math\pgfmathfunctions.trigonometric.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\math\pgfmathfunctions.random.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\math\pgfmathfunctions.comparison.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\math\pgfmathfunctions.base.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\math\pgfmathfunctions.round.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\math\pgfmathfunctions.misc.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\math\pgfmathfunctions.integerarithmetics.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\math\pgfmathcalc.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\math\pgfmathfloat.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\base\size11.clo
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\base\size11.clo
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\base\size11.clo
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmr10.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\pgf\basiclayer\pgfcore.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\pgf\basiclayer\pgfcore.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\graphics\graphicx.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\graphics\graphicx.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\graphics\graphics.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\graphics\graphics.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\graphics\trig.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\graphics\trig.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\graphics-cfg\graphics.cfg
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\graphics-cfg\graphics.cfg
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\graphics-cfg\graphics.cfg
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\graphics-def\pdftex.def
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\graphics-def\pdftex.def
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\graphics-def\pdftex.def
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\pgf\systemlayer\pgfsys.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\pgf\systemlayer\pgfsys.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\systemlayer\pgfsys.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\systemlayer\pgfsys.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\systemlayer\pgfsys.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\systemlayer\pgf.cfg
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\systemlayer\pgfsys-pdftex.def
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\systemlayer\pgfsys-pdftex.def
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\systemlayer\pgfsys-common-pdf.def
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\systemlayer\pgfsyssoftpath.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\systemlayer\pgfsyssoftpath.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\systemlayer\pgfsyssoftpath.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\systemlayer\pgfsysprotocol.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\systemlayer\pgfsysprotocol.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\systemlayer\pgfsysprotocol.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\xcolor\xcolor.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\xcolor\xcolor.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\graphics-cfg\color.cfg
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\graphics-cfg\color.cfg
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\graphics-cfg\color.cfg
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\graphics\mathcolor.ltx
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\graphics\mathcolor.ltx
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\graphics\mathcolor.ltx
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\basiclayer\pgfcore.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\basiclayer\pgfcore.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\basiclayer\pgfcore.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\math\pgfint.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\basiclayer\pgfcorepoints.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\basiclayer\pgfcorepathconstruct.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\basiclayer\pgfcorepathusage.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\basiclayer\pgfcorescopes.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\basiclayer\pgfcoregraphicstate.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\basiclayer\pgfcoretransformations.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\basiclayer\pgfcorequick.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\basiclayer\pgfcoreobjects.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\basiclayer\pgfcorepathprocessing.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\basiclayer\pgfcorearrows.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\basiclayer\pgfcoreshade.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\basiclayer\pgfcoreimage.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\basiclayer\pgfcoreexternal.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\basiclayer\pgfcorelayers.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\basiclayer\pgfcoretransparency.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\basiclayer\pgfcorepatterns.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\basiclayer\pgfcorerdf.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\pgf\utilities\xxcolor.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\pgf\utilities\xxcolor.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\atbegshi\atbegshi.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\base\atbegshi-ltx.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\base\atbegshi-ltx.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\hyperref\hyperref.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\kvsetkeys\kvsetkeys.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\kvsetkeys\kvsetkeys.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\kvdefinekeys\kvdefinekeys.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\kvdefinekeys\kvdefinekeys.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pdfescape\pdfescape.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pdfescape\pdfescape.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\ltxcmds\ltxcmds.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\ltxcmds\ltxcmds.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pdftexcmds\pdftexcmds.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pdftexcmds\pdftexcmds.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\infwarerr\infwarerr.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\infwarerr\infwarerr.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\hycolor\hycolor.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\hycolor\hycolor.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\hyperref\nameref.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\hyperref\nameref.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\refcount\refcount.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\refcount\refcount.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\gettitlestring\gettitlestring.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\gettitlestring\gettitlestring.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\kvoptions\kvoptions.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\kvoptions\kvoptions.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\stringenc\stringenc.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\stringenc\stringenc.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\hyperref\pd1enc.def
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\hyperref\pd1enc.def
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\hyperref\pd1enc.def
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\intcalc\intcalc.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\intcalc\intcalc.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\hyperref\puenc.def
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\hyperref\puenc.def
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\hyperref\puenc.def
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\url\url.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\url\url.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\bitset\bitset.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\bitset\bitset.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\bigintcalc\bigintcalc.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\bigintcalc\bigintcalc.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\hyperref\hpdftex.def
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\hyperref\hpdftex.def
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\hyperref\hpdftex.def
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\atveryend\atveryend.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\base\atveryend-ltx.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\base\atveryend-ltx.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\rerunfilecheck\rerunfilecheck.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\rerunfilecheck\rerunfilecheck.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\uniquecounter\uniquecounter.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\uniquecounter\uniquecounter.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbaserequires.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbaserequires.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasecompatibility.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasecompatibility.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasefont.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasefont.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\amsfonts\amssymb.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\amsfonts\amssymb.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\amsfonts\amsfonts.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\amsfonts\amsfonts.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\sansmathaccent\sansmathaccent.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\sansmathaccent\sansmathaccent.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\sansmathaccent\sansmathaccent.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\koma-script\scrlfile.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\koma-script\scrlfile.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\koma-script\scrlfile.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\koma-script\scrlfile-hook.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\koma-script\scrlfile-hook.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\koma-script\scrlogo.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\koma-script\scrlogo.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasetranslator.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasetranslator.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\translator\translator.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\translator\translator.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasemisc.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasemisc.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasetwoscreens.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasetwoscreens.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbaseoverlay.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbaseoverlay.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasetitle.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasetitle.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasesection.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasesection.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbaseframe.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbaseframe.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbaseverbatim.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbaseverbatim.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbaseframesize.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbaseframesize.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbaseframecomponents.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbaseframecomponents.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasecolor.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasecolor.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasenotes.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasenotes.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasetoc.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasetoc.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasetemplates.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasetemplates.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbaseauxtemplates.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbaseauxtemplates.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbaseboxes.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbaseboxes.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbaselocalstructure.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbaselocalstructure.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\tools\enumerate.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\tools\enumerate.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasenavigation.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasenavigation.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasenavigationsymbols.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasenavigationsymbols.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasenavigationsymbols.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasenavigationsymbols.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasenavigationsymbols.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasetheorems.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasetheorems.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\amsmath\amsmath.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\amsmath\amsmath.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\amsmath\amsopn.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\amsmath\amstext.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\amsmath\amstext.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\amsmath\amsgen.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\amsmath\amsgen.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\amsmath\amsbsy.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\amsmath\amsbsy.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\amsmath\amsopn.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\amscls\amsthm.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\amscls\amsthm.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasethemes.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerbasethemes.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmss10.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerthemedefault.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerthemedefault.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerfontthemedefault.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerfontthemedefault.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamercolorthemedefault.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamercolorthemedefault.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerinnerthemedefault.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerinnerthemedefault.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamericonbook.pdf
+OUTPUT slides2.pdf
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamericonbook.pdf
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamericonbook.pdf
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamericonbook.20.pdf
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamericonbook.20.pdf
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamericonbook.20.pdf
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamericonarticle.pdf
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamericonarticle.pdf
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamericonarticle.pdf
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamericonarticle.20.pdf
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamericonarticle.20.pdf
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamericonarticle.20.pdf
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamericononline.pdf
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamericononline.pdf
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamericononline.pdf
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamericononline.20.pdf
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamericononline.20.pdf
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamericononline.20.pdf
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerouterthemedefault.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\beamer\beamerouterthemedefault.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\doublestroke\dsfont.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\doublestroke\dsfont.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\pgf\frontendlayer\tikz.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\pgf\frontendlayer\tikz.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\pgf\basiclayer\pgf.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\pgf\basiclayer\pgf.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\modules\pgfmoduleshapes.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\modules\pgfmoduleplot.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\pgf\compatibility\pgfcomp-version-0-65.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\pgf\compatibility\pgfcomp-version-0-65.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\pgf\compatibility\pgfcomp-version-1-18.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\pgf\compatibility\pgfcomp-version-1-18.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\pgf\utilities\pgffor.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\pgf\utilities\pgffor.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\utilities\pgffor.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\utilities\pgffor.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\utilities\pgffor.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\frontendlayer\tikz\tikz.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\frontendlayer\tikz\tikz.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\frontendlayer\tikz\tikz.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\libraries\pgflibraryplothandlers.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\libraries\pgflibraryplothandlers.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\modules\pgfmodulematrix.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\frontendlayer\tikz\libraries\tikzlibrarytopaths.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\frontendlayer\tikz\libraries\tikzlibrarytopaths.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\cleveref\cleveref.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\cleveref\cleveref.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\tools\bm.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\tools\bm.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\adjustbox\adjustbox.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\adjustbox\adjustbox.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\xkeyval\xkeyval.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\xkeyval\xkeyval.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\xkeyval\xkeyval.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\xkeyval\xkvutils.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\adjustbox\adjcalc.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\adjustbox\adjcalc.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\adjustbox\trimclip.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\adjustbox\trimclip.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\collectbox\collectbox.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\collectbox\collectbox.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\adjustbox\tc-pdftex.def
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\adjustbox\tc-pdftex.def
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\adjustbox\tc-pdftex.def
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\ifoddpage\ifoddpage.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\ifoddpage\ifoddpage.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\ifoddpage\ifoddpage.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\varwidth\varwidth.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\varwidth\varwidth.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\varwidth\varwidth.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\caption\subcaption.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\caption\subcaption.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\caption\caption.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\caption\caption.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\caption\caption3.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\caption\caption3.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\caption\caption-beamer.sto
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\caption\caption-beamer.sto
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\caption\caption-beamer.sto
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\multirow\multirow.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\multirow\multirow.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\animate\animate.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\animate\animate.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\base\ifthen.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\base\ifthen.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\oberdiek\ifdraft.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\oberdiek\ifdraft.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\tools\calc.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\tools\calc.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\media9\pdfbase.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\media9\pdfbase.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\l3backend\l3backend-pdftex.def
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\l3backend\l3backend-pdftex.def
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\zref\zref-abspage.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\zref\zref-abspage.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\zref\zref-base.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\zref\zref-base.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\etexcmds\etexcmds.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\etexcmds\etexcmds.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\auxhook\auxhook.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\auxhook\auxhook.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\ocgx2\ocgbase.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\ocgx2\ocgbase.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\frontendlayer\tikz\libraries\tikzlibrarypositioning.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\frontendlayer\tikz\libraries\tikzlibrarypositioning.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\libraries\pgflibraryarrows.meta.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\libraries\pgflibraryarrows.meta.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\libraries\pgflibraryarrows.meta.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\frontendlayer\tikz\libraries\tikzlibraryshapes.arrows.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\frontendlayer\tikz\libraries\tikzlibraryshapes.arrows.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\libraries\shapes\pgflibraryshapes.arrows.code.tex
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\generic\pgf\libraries\shapes\pgflibraryshapes.arrows.code.tex
+INPUT .\slides2.aux
+INPUT .\slides2.aux
+INPUT slides2.aux
+OUTPUT slides2.aux
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\context\base\mkii\supp-pdf.mkii
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\context\base\mkii\supp-pdf.mkii
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\context\base\mkii\supp-pdf.mkii
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\epstopdf-pkg\epstopdf-base.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\epstopdf-pkg\epstopdf-base.sty
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\00miktex\epstopdf-sys.cfg
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\00miktex\epstopdf-sys.cfg
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\00miktex\epstopdf-sys.cfg
+INPUT .\slides2.out
+INPUT .\slides2.out
+INPUT slides2.out
+INPUT slides2.out
+INPUT .\slides2.out
+INPUT .\slides2.out
+OUTPUT slides2.out
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\translator\translator-basic-dictionary-English.dict
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\translator\translator-basic-dictionary-English.dict
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\translator\translator-basic-dictionary-English.dict
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\translator\translator-bibliography-dictionary-English.dict
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\translator\translator-bibliography-dictionary-English.dict
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\translator\translator-bibliography-dictionary-English.dict
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\translator\translator-environment-dictionary-English.dict
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\translator\translator-environment-dictionary-English.dict
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\translator\translator-environment-dictionary-English.dict
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\translator\translator-months-dictionary-English.dict
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\translator\translator-months-dictionary-English.dict
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\translator\translator-months-dictionary-English.dict
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\translator\translator-numbers-dictionary-English.dict
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\translator\translator-numbers-dictionary-English.dict
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\translator\translator-numbers-dictionary-English.dict
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\translator\translator-theorem-dictionary-English.dict
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\translator\translator-theorem-dictionary-English.dict
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\translator\translator-theorem-dictionary-English.dict
+INPUT .\slides2.nav
+INPUT .\slides2.nav
+INPUT slides2.nav
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmss8.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmss12.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmss8.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmmi10.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmmi8.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmmi6.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmsy10.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmsy8.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmsy6.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmex10.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmex8.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmex7.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\amsfonts\umsa.fd
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\amsfonts\umsa.fd
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\amsfonts\umsa.fd
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msam10.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msam10.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msam7.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\amsfonts\umsb.fd
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\amsfonts\umsb.fd
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\amsfonts\umsb.fd
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm10.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm10.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm7.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\sansmathaccent\ot1mathkerncmss.fd
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\sansmathaccent\ot1mathkerncmss.fd
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\sansmathaccent\ot1mathkerncmss.fd
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\sansmathaccent\mathkerncmssi10.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\sansmathaccent\mathkerncmssi8.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\sansmathaccent\mathkerncmssi8.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmbx10.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmbx8.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmbx6.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmmib10.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmmib8.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmmib6.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmbsy10.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmbsy8.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmbsy6.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\sansmathaccent\mathkerncmssxi10.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\sansmathaccent\mathkerncmssxi8.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\sansmathaccent\mathkerncmssxi8.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmss8.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\MiKTeX\fonts\map\pdftex\pdftex.map
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmss9.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmssbx10.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmss8.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmmi9.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmsy9.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmex9.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmex7.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msam10.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msam5.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm10.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm5.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\sansmathaccent\mathkerncmssi9.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\sansmathaccent\mathkerncmssi8.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmbx9.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmbx5.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmmib9.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmmib5.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmbsy9.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmbsy5.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\sansmathaccent\mathkerncmssxi9.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\sansmathaccent\mathkerncmssxi8.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmss10.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmss8.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmex7.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msam10.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msam7.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm10.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm7.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\sansmathaccent\mathkerncmssi10.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\sansmathaccent\mathkerncmssi8.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmbx10.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmbx7.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmmib10.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmmib7.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmbsy10.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmbsy7.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\sansmathaccent\mathkerncmssxi10.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\sansmathaccent\mathkerncmssxi8.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\base\ts1cmss.fd
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\base\ts1cmss.fd
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\tex\latex\base\ts1cmss.fd
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\tcss0900.tfm
+INPUT .\figs\intro-0.png
+INPUT .\figs\intro-0.png
+INPUT .\figs\intro-0.png
+INPUT .\figs\intro-0.png
+INPUT .\figs\intro-0.png
+INPUT .\figs\intro-0.png
+INPUT .\figs\intro-0.png
+INPUT .\figs\intro-1.png
+INPUT .\figs\intro-1.png
+INPUT .\figs\intro-1.png
+INPUT .\figs\intro-1.png
+INPUT .\figs\intro-1.png
+INPUT .\figs\intro-1.png
+INPUT .\figs\intro-1.png
+INPUT .\figs\intro-2.png
+INPUT .\figs\intro-2.png
+INPUT .\figs\intro-2.png
+INPUT .\figs\intro-2.png
+INPUT .\figs\intro-2.png
+INPUT .\figs\intro-2.png
+INPUT .\figs\intro-2.png
+INPUT .\figs\intro-3.png
+INPUT .\figs\intro-3.png
+INPUT .\figs\intro-3.png
+INPUT .\figs\intro-3.png
+INPUT .\figs\intro-3.png
+INPUT .\figs\intro-3.png
+INPUT .\figs\intro-3.png
+INPUT .\figs\intro-4.png
+INPUT .\figs\intro-4.png
+INPUT .\figs\intro-4.png
+INPUT .\figs\intro-4.png
+INPUT .\figs\intro-4.png
+INPUT .\figs\intro-4.png
+INPUT .\figs\intro-4.png
+INPUT .\figs\intro-5.png
+INPUT .\figs\intro-5.png
+INPUT .\figs\intro-5.png
+INPUT .\figs\intro-5.png
+INPUT .\figs\intro-5.png
+INPUT .\figs\intro-5.png
+INPUT .\figs\intro-5.png
+INPUT .\figs\intro-6.png
+INPUT .\figs\intro-6.png
+INPUT .\figs\intro-6.png
+INPUT .\figs\intro-7.png
+INPUT .\figs\intro-7.png
+INPUT .\figs\intro-7.png
+INPUT .\figs\intro-7.png
+INPUT .\figs\intro-7.png
+INPUT .\figs\intro-7.png
+INPUT .\figs\intro-7.png
+INPUT .\figs\intro-8.png
+INPUT .\figs\intro-8.png
+INPUT .\figs\intro-8.png
+INPUT .\figs\intro-8.png
+INPUT .\figs\intro-8.png
+INPUT .\figs\intro-8.png
+INPUT .\figs\intro-8.png
+INPUT .\figs\intro-9.png
+INPUT .\figs\intro-9.png
+INPUT .\figs\intro-9.png
+INPUT .\figs\intro-9.png
+INPUT .\figs\intro-9.png
+INPUT .\figs\intro-9.png
+INPUT .\figs\intro-9.png
+INPUT .\figs\intro-10.png
+INPUT .\figs\intro-10.png
+INPUT .\figs\intro-10.png
+INPUT .\figs\intro-10.png
+INPUT .\figs\intro-10.png
+INPUT .\figs\intro-10.png
+INPUT .\figs\intro-10.png
+INPUT .\figs\intro-11.png
+INPUT .\figs\intro-11.png
+INPUT .\figs\intro-11.png
+INPUT .\figs\intro-11.png
+INPUT .\figs\intro-11.png
+INPUT .\figs\intro-11.png
+INPUT .\figs\intro-11.png
+INPUT .\figs\intro-12.png
+INPUT .\figs\intro-12.png
+INPUT .\figs\intro-12.png
+INPUT .\figs\intro-12.png
+INPUT .\figs\intro-12.png
+INPUT .\figs\intro-12.png
+INPUT .\figs\intro-12.png
+INPUT .\figs\intro-13.png
+INPUT .\figs\intro-13.png
+INPUT .\figs\intro-13.png
+INPUT .\figs\intro-13.png
+INPUT .\figs\intro-13.png
+INPUT .\figs\intro-13.png
+INPUT .\figs\intro-13.png
+INPUT .\figs\intro-14.png
+INPUT .\figs\intro-14.png
+INPUT .\figs\intro-14.png
+INPUT .\figs\intro-14.png
+INPUT .\figs\intro-14.png
+INPUT .\figs\intro-14.png
+INPUT .\figs\intro-14.png
+INPUT .\figs\intro-15.png
+INPUT .\figs\intro-15.png
+INPUT .\figs\intro-15.png
+INPUT .\figs\intro-15.png
+INPUT .\figs\intro-15.png
+INPUT .\figs\intro-15.png
+INPUT .\figs\intro-15.png
+INPUT .\figs\intro-16.png
+INPUT .\figs\intro-16.png
+INPUT .\figs\intro-16.png
+INPUT .\figs\intro-16.png
+INPUT .\figs\intro-16.png
+INPUT .\figs\intro-16.png
+INPUT .\figs\intro-16.png
+INPUT .\figs\intro-17.png
+INPUT .\figs\intro-17.png
+INPUT .\figs\intro-17.png
+INPUT .\figs\intro-18.png
+INPUT .\figs\intro-18.png
+INPUT .\figs\intro-18.png
+INPUT .\figs\intro-18.png
+INPUT .\figs\intro-18.png
+INPUT .\figs\intro-18.png
+INPUT .\figs\intro-18.png
+INPUT .\figs\intro-19.png
+INPUT .\figs\intro-19.png
+INPUT .\figs\intro-19.png
+INPUT .\figs\intro-19.png
+INPUT .\figs\intro-19.png
+INPUT .\figs\intro-19.png
+INPUT .\figs\intro-19.png
+INPUT .\figs\intro-20.png
+INPUT .\figs\intro-20.png
+INPUT .\figs\intro-20.png
+INPUT .\figs\intro-20.png
+INPUT .\figs\intro-20.png
+INPUT .\figs\intro-20.png
+INPUT .\figs\intro-20.png
+INPUT .\figs\intro-21.png
+INPUT .\figs\intro-21.png
+INPUT .\figs\intro-21.png
+INPUT .\figs\intro-21.png
+INPUT .\figs\intro-21.png
+INPUT .\figs\intro-21.png
+INPUT .\figs\intro-21.png
+INPUT .\figs\intro-22.png
+INPUT .\figs\intro-22.png
+INPUT .\figs\intro-22.png
+INPUT .\figs\intro-22.png
+INPUT .\figs\intro-22.png
+INPUT .\figs\intro-22.png
+INPUT .\figs\intro-22.png
+INPUT .\figs\intro-23.png
+INPUT .\figs\intro-23.png
+INPUT .\figs\intro-23.png
+INPUT .\figs\intro-23.png
+INPUT .\figs\intro-23.png
+INPUT .\figs\intro-23.png
+INPUT .\figs\intro-23.png
+INPUT .\figs\intro-24.png
+INPUT .\figs\intro-24.png
+INPUT .\figs\intro-24.png
+INPUT .\figs\intro-24.png
+INPUT .\figs\intro-24.png
+INPUT .\figs\intro-24.png
+INPUT .\figs\intro-24.png
+INPUT .\figs\intro-25.png
+INPUT .\figs\intro-25.png
+INPUT .\figs\intro-25.png
+INPUT .\figs\intro-25.png
+INPUT .\figs\intro-25.png
+INPUT .\figs\intro-25.png
+INPUT .\figs\intro-25.png
+INPUT .\figs\intro-26.png
+INPUT .\figs\intro-26.png
+INPUT .\figs\intro-26.png
+INPUT .\figs\intro-26.png
+INPUT .\figs\intro-26.png
+INPUT .\figs\intro-26.png
+INPUT .\figs\intro-26.png
+INPUT .\figs\intro-27.png
+INPUT .\figs\intro-27.png
+INPUT .\figs\intro-27.png
+INPUT .\figs\intro-27.png
+INPUT .\figs\intro-27.png
+INPUT .\figs\intro-27.png
+INPUT .\figs\intro-27.png
+INPUT .\figs\intro-28.png
+INPUT .\figs\intro-28.png
+INPUT .\figs\intro-28.png
+INPUT .\figs\intro-29.png
+INPUT .\figs\intro-29.png
+INPUT .\figs\intro-29.png
+INPUT .\figs\intro-29.png
+INPUT .\figs\intro-29.png
+INPUT .\figs\intro-29.png
+INPUT .\figs\intro-29.png
+INPUT .\figs\intro-30.png
+INPUT .\figs\intro-30.png
+INPUT .\figs\intro-30.png
+INPUT .\figs\intro-30.png
+INPUT .\figs\intro-30.png
+INPUT .\figs\intro-30.png
+INPUT .\figs\intro-30.png
+INPUT .\figs\intro-31.png
+INPUT .\figs\intro-31.png
+INPUT .\figs\intro-31.png
+INPUT .\figs\intro-31.png
+INPUT .\figs\intro-31.png
+INPUT .\figs\intro-31.png
+INPUT .\figs\intro-31.png
+INPUT .\figs\intro-32.png
+INPUT .\figs\intro-32.png
+INPUT .\figs\intro-32.png
+INPUT .\figs\intro-32.png
+INPUT .\figs\intro-32.png
+INPUT .\figs\intro-32.png
+INPUT .\figs\intro-32.png
+INPUT .\figs\intro-33.png
+INPUT .\figs\intro-33.png
+INPUT .\figs\intro-33.png
+INPUT .\figs\intro-33.png
+INPUT .\figs\intro-33.png
+INPUT .\figs\intro-33.png
+INPUT .\figs\intro-33.png
+INPUT .\figs\intro-34.png
+INPUT .\figs\intro-34.png
+INPUT .\figs\intro-34.png
+INPUT .\figs\intro-34.png
+INPUT .\figs\intro-34.png
+INPUT .\figs\intro-34.png
+INPUT .\figs\intro-34.png
+INPUT .\figs\intro-35.png
+INPUT .\figs\intro-35.png
+INPUT .\figs\intro-35.png
+INPUT .\figs\intro-35.png
+INPUT .\figs\intro-35.png
+INPUT .\figs\intro-35.png
+INPUT .\figs\intro-35.png
+INPUT .\figs\intro-36.png
+INPUT .\figs\intro-36.png
+INPUT .\figs\intro-36.png
+INPUT .\figs\intro-36.png
+INPUT .\figs\intro-36.png
+INPUT .\figs\intro-36.png
+INPUT .\figs\intro-36.png
+INPUT .\figs\intro-37.png
+INPUT .\figs\intro-37.png
+INPUT .\figs\intro-37.png
+INPUT .\figs\intro-37.png
+INPUT .\figs\intro-37.png
+INPUT .\figs\intro-37.png
+INPUT .\figs\intro-37.png
+INPUT .\figs\intro-38.png
+INPUT .\figs\intro-38.png
+INPUT .\figs\intro-38.png
+INPUT .\figs\intro-38.png
+INPUT .\figs\intro-38.png
+INPUT .\figs\intro-38.png
+INPUT .\figs\intro-38.png
+INPUT .\figs\intro-39.png
+INPUT .\figs\intro-39.png
+INPUT .\figs\intro-39.png
+INPUT .\figs\intro-40.png
+INPUT .\figs\intro-40.png
+INPUT .\figs\intro-40.png
+INPUT .\figs\intro-40.png
+INPUT .\figs\intro-40.png
+INPUT .\figs\intro-40.png
+INPUT .\figs\intro-40.png
+INPUT .\figs\intro-41.png
+INPUT .\figs\intro-41.png
+INPUT .\figs\intro-41.png
+INPUT .\figs\intro-41.png
+INPUT .\figs\intro-41.png
+INPUT .\figs\intro-41.png
+INPUT .\figs\intro-41.png
+INPUT .\figs\intro-42.png
+INPUT .\figs\intro-42.png
+INPUT .\figs\intro-42.png
+INPUT .\figs\intro-42.png
+INPUT .\figs\intro-42.png
+INPUT .\figs\intro-42.png
+INPUT .\figs\intro-42.png
+INPUT .\figs\intro-43.png
+INPUT .\figs\intro-43.png
+INPUT .\figs\intro-43.png
+INPUT .\figs\intro-43.png
+INPUT .\figs\intro-43.png
+INPUT .\figs\intro-43.png
+INPUT .\figs\intro-43.png
+INPUT .\figs\intro-44.png
+INPUT .\figs\intro-44.png
+INPUT .\figs\intro-44.png
+INPUT .\figs\intro-44.png
+INPUT .\figs\intro-44.png
+INPUT .\figs\intro-44.png
+INPUT .\figs\intro-44.png
+INPUT .\figs\intro-45.png
+INPUT .\figs\intro-45.png
+INPUT .\figs\intro-45.png
+INPUT .\figs\intro-45.png
+INPUT .\figs\intro-45.png
+INPUT .\figs\intro-45.png
+INPUT .\figs\intro-45.png
+INPUT .\figs\intro-46.png
+INPUT .\figs\intro-46.png
+INPUT .\figs\intro-46.png
+INPUT .\figs\intro-46.png
+INPUT .\figs\intro-46.png
+INPUT .\figs\intro-46.png
+INPUT .\figs\intro-46.png
+INPUT .\figs\intro-47.png
+INPUT .\figs\intro-47.png
+INPUT .\figs\intro-47.png
+INPUT .\figs\intro-47.png
+INPUT .\figs\intro-47.png
+INPUT .\figs\intro-47.png
+INPUT .\figs\intro-47.png
+INPUT .\figs\intro-48.png
+INPUT .\figs\intro-48.png
+INPUT .\figs\intro-48.png
+INPUT .\figs\intro-48.png
+INPUT .\figs\intro-48.png
+INPUT .\figs\intro-48.png
+INPUT .\figs\intro-48.png
+INPUT .\figs\intro-49.png
+INPUT .\figs\intro-49.png
+INPUT .\figs\intro-49.png
+INPUT .\figs\intro-49.png
+INPUT .\figs\intro-49.png
+INPUT .\figs\intro-49.png
+INPUT .\figs\intro-49.png
+INPUT .\figs\intro-50.png
+INPUT .\figs\intro-50.png
+INPUT .\figs\intro-50.png
+INPUT .\figs\intro-51.png
+INPUT .\figs\intro-51.png
+INPUT .\figs\intro-51.png
+INPUT .\figs\intro-51.png
+INPUT .\figs\intro-51.png
+INPUT .\figs\intro-51.png
+INPUT .\figs\intro-51.png
+INPUT .\figs\intro-52.png
+INPUT .\figs\intro-52.png
+INPUT .\figs\intro-52.png
+INPUT .\figs\intro-52.png
+INPUT .\figs\intro-52.png
+INPUT .\figs\intro-52.png
+INPUT .\figs\intro-52.png
+INPUT .\figs\intro-53.png
+INPUT .\figs\intro-53.png
+INPUT .\figs\intro-53.png
+INPUT .\figs\intro-53.png
+INPUT .\figs\intro-53.png
+INPUT .\figs\intro-53.png
+INPUT .\figs\intro-53.png
+INPUT .\figs\intro-54.png
+INPUT .\figs\intro-54.png
+INPUT .\figs\intro-54.png
+INPUT .\figs\intro-54.png
+INPUT .\figs\intro-54.png
+INPUT .\figs\intro-54.png
+INPUT .\figs\intro-54.png
+INPUT .\figs\intro-55.png
+INPUT .\figs\intro-55.png
+INPUT .\figs\intro-55.png
+INPUT .\figs\intro-55.png
+INPUT .\figs\intro-55.png
+INPUT .\figs\intro-55.png
+INPUT .\figs\intro-55.png
+INPUT .\figs\intro-56.png
+INPUT .\figs\intro-56.png
+INPUT .\figs\intro-56.png
+INPUT .\figs\intro-56.png
+INPUT .\figs\intro-56.png
+INPUT .\figs\intro-56.png
+INPUT .\figs\intro-56.png
+INPUT .\figs\intro-57.png
+INPUT .\figs\intro-57.png
+INPUT .\figs\intro-57.png
+INPUT .\figs\intro-57.png
+INPUT .\figs\intro-57.png
+INPUT .\figs\intro-57.png
+INPUT .\figs\intro-57.png
+INPUT .\figs\intro-58.png
+INPUT .\figs\intro-58.png
+INPUT .\figs\intro-58.png
+INPUT .\figs\intro-58.png
+INPUT .\figs\intro-58.png
+INPUT .\figs\intro-58.png
+INPUT .\figs\intro-58.png
+INPUT .\figs\intro-59.png
+INPUT .\figs\intro-59.png
+INPUT .\figs\intro-59.png
+INPUT .\figs\intro-59.png
+INPUT .\figs\intro-59.png
+INPUT .\figs\intro-59.png
+INPUT .\figs\intro-59.png
+INPUT .\figs\intro-60.png
+INPUT .\figs\intro-60.png
+INPUT .\figs\intro-60.png
+INPUT .\figs\intro-60.png
+INPUT .\figs\intro-60.png
+INPUT .\figs\intro-60.png
+INPUT .\figs\intro-60.png
+INPUT .\figs\intro-61.png
+INPUT .\figs\intro-61.png
+INPUT .\figs\intro-61.png
+INPUT .\figs\intro-62.png
+INPUT .\figs\intro-62.png
+INPUT .\figs\intro-62.png
+INPUT .\figs\intro-62.png
+INPUT .\figs\intro-62.png
+INPUT .\figs\intro-62.png
+INPUT .\figs\intro-62.png
+INPUT .\figs\intro-63.png
+INPUT .\figs\intro-63.png
+INPUT .\figs\intro-63.png
+INPUT .\figs\intro-63.png
+INPUT .\figs\intro-63.png
+INPUT .\figs\intro-63.png
+INPUT .\figs\intro-63.png
+INPUT .\figs\intro-64.png
+INPUT .\figs\intro-64.png
+INPUT .\figs\intro-64.png
+INPUT .\figs\intro-64.png
+INPUT .\figs\intro-64.png
+INPUT .\figs\intro-64.png
+INPUT .\figs\intro-64.png
+INPUT .\figs\intro-65.png
+INPUT .\figs\intro-65.png
+INPUT .\figs\intro-65.png
+INPUT .\figs\intro-65.png
+INPUT .\figs\intro-65.png
+INPUT .\figs\intro-65.png
+INPUT .\figs\intro-65.png
+INPUT .\figs\intro-66.png
+INPUT .\figs\intro-66.png
+INPUT .\figs\intro-66.png
+INPUT .\figs\intro-66.png
+INPUT .\figs\intro-66.png
+INPUT .\figs\intro-66.png
+INPUT .\figs\intro-66.png
+INPUT .\figs\intro-67.png
+INPUT .\figs\intro-67.png
+INPUT .\figs\intro-67.png
+INPUT .\figs\intro-67.png
+INPUT .\figs\intro-67.png
+INPUT .\figs\intro-67.png
+INPUT .\figs\intro-67.png
+INPUT .\figs\intro-68.png
+INPUT .\figs\intro-68.png
+INPUT .\figs\intro-68.png
+INPUT .\figs\intro-68.png
+INPUT .\figs\intro-68.png
+INPUT .\figs\intro-68.png
+INPUT .\figs\intro-68.png
+INPUT .\figs\intro-69.png
+INPUT .\figs\intro-69.png
+INPUT .\figs\intro-69.png
+INPUT .\figs\intro-69.png
+INPUT .\figs\intro-69.png
+INPUT .\figs\intro-69.png
+INPUT .\figs\intro-69.png
+INPUT .\figs\intro-70.png
+INPUT .\figs\intro-70.png
+INPUT .\figs\intro-70.png
+INPUT .\figs\intro-70.png
+INPUT .\figs\intro-70.png
+INPUT .\figs\intro-70.png
+INPUT .\figs\intro-70.png
+INPUT .\figs\intro-71.png
+INPUT .\figs\intro-71.png
+INPUT .\figs\intro-71.png
+INPUT .\figs\intro-71.png
+INPUT .\figs\intro-71.png
+INPUT .\figs\intro-71.png
+INPUT .\figs\intro-71.png
+INPUT .\figs\intro-72.png
+INPUT .\figs\intro-72.png
+INPUT .\figs\intro-72.png
+INPUT .\figs\intro-73.png
+INPUT .\figs\intro-73.png
+INPUT .\figs\intro-73.png
+INPUT .\figs\intro-73.png
+INPUT .\figs\intro-73.png
+INPUT .\figs\intro-73.png
+INPUT .\figs\intro-73.png
+INPUT .\figs\intro-74.png
+INPUT .\figs\intro-74.png
+INPUT .\figs\intro-74.png
+INPUT .\figs\intro-74.png
+INPUT .\figs\intro-74.png
+INPUT .\figs\intro-74.png
+INPUT .\figs\intro-74.png
+INPUT .\figs\intro-75.png
+INPUT .\figs\intro-75.png
+INPUT .\figs\intro-75.png
+INPUT .\figs\intro-75.png
+INPUT .\figs\intro-75.png
+INPUT .\figs\intro-75.png
+INPUT .\figs\intro-75.png
+INPUT .\figs\intro-76.png
+INPUT .\figs\intro-76.png
+INPUT .\figs\intro-76.png
+INPUT .\figs\intro-76.png
+INPUT .\figs\intro-76.png
+INPUT .\figs\intro-76.png
+INPUT .\figs\intro-76.png
+INPUT .\figs\intro-77.png
+INPUT .\figs\intro-77.png
+INPUT .\figs\intro-77.png
+INPUT .\figs\intro-77.png
+INPUT .\figs\intro-77.png
+INPUT .\figs\intro-77.png
+INPUT .\figs\intro-77.png
+INPUT .\figs\intro-78.png
+INPUT .\figs\intro-78.png
+INPUT .\figs\intro-78.png
+INPUT .\figs\intro-78.png
+INPUT .\figs\intro-78.png
+INPUT .\figs\intro-78.png
+INPUT .\figs\intro-78.png
+INPUT .\figs\intro-79.png
+INPUT .\figs\intro-79.png
+INPUT .\figs\intro-79.png
+INPUT .\figs\intro-79.png
+INPUT .\figs\intro-79.png
+INPUT .\figs\intro-79.png
+INPUT .\figs\intro-79.png
+INPUT .\figs\intro-80.png
+INPUT .\figs\intro-80.png
+INPUT .\figs\intro-80.png
+INPUT .\figs\intro-80.png
+INPUT .\figs\intro-80.png
+INPUT .\figs\intro-80.png
+INPUT .\figs\intro-80.png
+INPUT .\figs\intro-81.png
+INPUT .\figs\intro-81.png
+INPUT .\figs\intro-81.png
+INPUT .\figs\intro-81.png
+INPUT .\figs\intro-81.png
+INPUT .\figs\intro-81.png
+INPUT .\figs\intro-81.png
+INPUT .\figs\intro-82.png
+INPUT .\figs\intro-82.png
+INPUT .\figs\intro-82.png
+INPUT .\figs\intro-82.png
+INPUT .\figs\intro-82.png
+INPUT .\figs\intro-82.png
+INPUT .\figs\intro-82.png
+INPUT .\figs\intro-83.png
+INPUT .\figs\intro-83.png
+INPUT .\figs\intro-83.png
+INPUT .\figs\intro-84.png
+INPUT .\figs\intro-84.png
+INPUT .\figs\intro-84.png
+INPUT .\figs\intro-84.png
+INPUT .\figs\intro-84.png
+INPUT .\figs\intro-84.png
+INPUT .\figs\intro-84.png
+INPUT .\figs\intro-85.png
+INPUT .\figs\intro-85.png
+INPUT .\figs\intro-85.png
+INPUT .\figs\intro-85.png
+INPUT .\figs\intro-85.png
+INPUT .\figs\intro-85.png
+INPUT .\figs\intro-85.png
+INPUT .\figs\intro-86.png
+INPUT .\figs\intro-86.png
+INPUT .\figs\intro-86.png
+INPUT .\figs\intro-86.png
+INPUT .\figs\intro-86.png
+INPUT .\figs\intro-86.png
+INPUT .\figs\intro-86.png
+INPUT .\figs\intro-87.png
+INPUT .\figs\intro-87.png
+INPUT .\figs\intro-87.png
+INPUT .\figs\intro-87.png
+INPUT .\figs\intro-87.png
+INPUT .\figs\intro-87.png
+INPUT .\figs\intro-87.png
+INPUT .\figs\intro-88.png
+INPUT .\figs\intro-88.png
+INPUT .\figs\intro-88.png
+INPUT .\figs\intro-88.png
+INPUT .\figs\intro-88.png
+INPUT .\figs\intro-88.png
+INPUT .\figs\intro-88.png
+INPUT .\figs\intro-89.png
+INPUT .\figs\intro-89.png
+INPUT .\figs\intro-89.png
+INPUT .\figs\intro-89.png
+INPUT .\figs\intro-89.png
+INPUT .\figs\intro-89.png
+INPUT .\figs\intro-89.png
+INPUT .\figs\intro-90.png
+INPUT .\figs\intro-90.png
+INPUT .\figs\intro-90.png
+INPUT .\figs\intro-90.png
+INPUT .\figs\intro-90.png
+INPUT .\figs\intro-90.png
+INPUT .\figs\intro-90.png
+INPUT .\figs\intro-91.png
+INPUT .\figs\intro-91.png
+INPUT .\figs\intro-91.png
+INPUT .\figs\intro-91.png
+INPUT .\figs\intro-91.png
+INPUT .\figs\intro-91.png
+INPUT .\figs\intro-91.png
+INPUT .\figs\intro-92.png
+INPUT .\figs\intro-92.png
+INPUT .\figs\intro-92.png
+INPUT .\figs\intro-92.png
+INPUT .\figs\intro-92.png
+INPUT .\figs\intro-92.png
+INPUT .\figs\intro-92.png
+INPUT .\figs\intro-93.png
+INPUT .\figs\intro-93.png
+INPUT .\figs\intro-93.png
+INPUT .\figs\intro-93.png
+INPUT .\figs\intro-93.png
+INPUT .\figs\intro-93.png
+INPUT .\figs\intro-93.png
+INPUT .\figs\intro-94.png
+INPUT .\figs\intro-94.png
+INPUT .\figs\intro-94.png
+INPUT .\figs\intro-95.png
+INPUT .\figs\intro-95.png
+INPUT .\figs\intro-95.png
+INPUT .\figs\intro-95.png
+INPUT .\figs\intro-95.png
+INPUT .\figs\intro-95.png
+INPUT .\figs\intro-95.png
+INPUT .\figs\intro-96.png
+INPUT .\figs\intro-96.png
+INPUT .\figs\intro-96.png
+INPUT .\figs\intro-96.png
+INPUT .\figs\intro-96.png
+INPUT .\figs\intro-96.png
+INPUT .\figs\intro-96.png
+INPUT .\figs\intro-97.png
+INPUT .\figs\intro-97.png
+INPUT .\figs\intro-97.png
+INPUT .\figs\intro-97.png
+INPUT .\figs\intro-97.png
+INPUT .\figs\intro-97.png
+INPUT .\figs\intro-97.png
+INPUT .\figs\intro-98.png
+INPUT .\figs\intro-98.png
+INPUT .\figs\intro-98.png
+INPUT .\figs\intro-98.png
+INPUT .\figs\intro-98.png
+INPUT .\figs\intro-98.png
+INPUT .\figs\intro-98.png
+INPUT .\figs\intro-99.png
+INPUT .\figs\intro-99.png
+INPUT .\figs\intro-99.png
+INPUT .\figs\intro-99.png
+INPUT .\figs\intro-99.png
+INPUT .\figs\intro-99.png
+INPUT .\figs\intro-99.png
+INPUT .\figs\intro-100.png
+INPUT .\figs\intro-100.png
+INPUT .\figs\intro-100.png
+INPUT .\figs\intro-100.png
+INPUT .\figs\intro-100.png
+INPUT .\figs\intro-100.png
+INPUT .\figs\intro-100.png
+INPUT .\figs\intro-101.png
+INPUT .\figs\intro-101.png
+INPUT .\figs\intro-101.png
+INPUT .\figs\intro-101.png
+INPUT .\figs\intro-101.png
+INPUT .\figs\intro-101.png
+INPUT .\figs\intro-101.png
+INPUT .\figs\intro-102.png
+INPUT .\figs\intro-102.png
+INPUT .\figs\intro-102.png
+INPUT .\figs\intro-102.png
+INPUT .\figs\intro-102.png
+INPUT .\figs\intro-102.png
+INPUT .\figs\intro-102.png
+INPUT .\figs\intro-103.png
+INPUT .\figs\intro-103.png
+INPUT .\figs\intro-103.png
+INPUT .\figs\intro-103.png
+INPUT .\figs\intro-103.png
+INPUT .\figs\intro-103.png
+INPUT .\figs\intro-103.png
+INPUT .\figs\intro-104.png
+INPUT .\figs\intro-104.png
+INPUT .\figs\intro-104.png
+INPUT .\figs\intro-104.png
+INPUT .\figs\intro-104.png
+INPUT .\figs\intro-104.png
+INPUT .\figs\intro-104.png
+INPUT .\figs\intro-105.png
+INPUT .\figs\intro-105.png
+INPUT .\figs\intro-105.png
+INPUT .\figs\intro-106.png
+INPUT .\figs\intro-106.png
+INPUT .\figs\intro-106.png
+INPUT .\figs\intro-106.png
+INPUT .\figs\intro-106.png
+INPUT .\figs\intro-106.png
+INPUT .\figs\intro-106.png
+INPUT .\figs\intro-107.png
+INPUT .\figs\intro-107.png
+INPUT .\figs\intro-107.png
+INPUT .\figs\intro-107.png
+INPUT .\figs\intro-107.png
+INPUT .\figs\intro-107.png
+INPUT .\figs\intro-107.png
+INPUT .\figs\intro-108.png
+INPUT .\figs\intro-108.png
+INPUT .\figs\intro-108.png
+INPUT .\figs\intro-108.png
+INPUT .\figs\intro-108.png
+INPUT .\figs\intro-108.png
+INPUT .\figs\intro-108.png
+INPUT .\figs\intro-109.png
+INPUT .\figs\intro-109.png
+INPUT .\figs\intro-109.png
+INPUT .\figs\intro-109.png
+INPUT .\figs\intro-109.png
+INPUT .\figs\intro-109.png
+INPUT .\figs\intro-109.png
+INPUT .\figs\intro-110.png
+INPUT .\figs\intro-110.png
+INPUT .\figs\intro-110.png
+INPUT .\figs\intro-110.png
+INPUT .\figs\intro-110.png
+INPUT .\figs\intro-110.png
+INPUT .\figs\intro-110.png
+INPUT .\figs\intro-111.png
+INPUT .\figs\intro-111.png
+INPUT .\figs\intro-111.png
+INPUT .\figs\intro-111.png
+INPUT .\figs\intro-111.png
+INPUT .\figs\intro-111.png
+INPUT .\figs\intro-111.png
+INPUT .\figs\intro-112.png
+INPUT .\figs\intro-112.png
+INPUT .\figs\intro-112.png
+INPUT .\figs\intro-112.png
+INPUT .\figs\intro-112.png
+INPUT .\figs\intro-112.png
+INPUT .\figs\intro-112.png
+INPUT .\figs\intro-113.png
+INPUT .\figs\intro-113.png
+INPUT .\figs\intro-113.png
+INPUT .\figs\intro-113.png
+INPUT .\figs\intro-113.png
+INPUT .\figs\intro-113.png
+INPUT .\figs\intro-113.png
+INPUT .\figs\intro-114.png
+INPUT .\figs\intro-114.png
+INPUT .\figs\intro-114.png
+INPUT .\figs\intro-114.png
+INPUT .\figs\intro-114.png
+INPUT .\figs\intro-114.png
+INPUT .\figs\intro-114.png
+INPUT .\figs\intro-115.png
+INPUT .\figs\intro-115.png
+INPUT .\figs\intro-115.png
+INPUT .\figs\intro-115.png
+INPUT .\figs\intro-115.png
+INPUT .\figs\intro-115.png
+INPUT .\figs\intro-115.png
+INPUT .\figs\intro-116.png
+INPUT .\figs\intro-116.png
+INPUT .\figs\intro-116.png
+INPUT .\figs\intro-117.png
+INPUT .\figs\intro-117.png
+INPUT .\figs\intro-117.png
+INPUT .\figs\intro-117.png
+INPUT .\figs\intro-117.png
+INPUT .\figs\intro-117.png
+INPUT .\figs\intro-117.png
+INPUT .\figs\intro-118.png
+INPUT .\figs\intro-118.png
+INPUT .\figs\intro-118.png
+INPUT .\figs\intro-118.png
+INPUT .\figs\intro-118.png
+INPUT .\figs\intro-118.png
+INPUT .\figs\intro-118.png
+INPUT .\figs\intro-119.png
+INPUT .\figs\intro-119.png
+INPUT .\figs\intro-119.png
+INPUT .\figs\intro-119.png
+INPUT .\figs\intro-119.png
+INPUT .\figs\intro-119.png
+INPUT .\figs\intro-119.png
+INPUT .\figs\intro-120.png
+INPUT .\figs\intro-120.png
+INPUT .\figs\intro-120.png
+INPUT .\figs\intro-120.png
+INPUT .\figs\intro-120.png
+INPUT .\figs\intro-120.png
+INPUT .\figs\intro-120.png
+INPUT .\figs\intro-121.png
+INPUT .\figs\intro-121.png
+INPUT .\figs\intro-121.png
+INPUT .\figs\intro-121.png
+INPUT .\figs\intro-121.png
+INPUT .\figs\intro-121.png
+INPUT .\figs\intro-121.png
+INPUT .\figs\intro-122.png
+INPUT .\figs\intro-122.png
+INPUT .\figs\intro-122.png
+INPUT .\figs\intro-122.png
+INPUT .\figs\intro-122.png
+INPUT .\figs\intro-122.png
+INPUT .\figs\intro-122.png
+INPUT .\figs\intro-123.png
+INPUT .\figs\intro-123.png
+INPUT .\figs\intro-123.png
+INPUT .\figs\intro-123.png
+INPUT .\figs\intro-123.png
+INPUT .\figs\intro-123.png
+INPUT .\figs\intro-123.png
+INPUT .\figs\intro-124.png
+INPUT .\figs\intro-124.png
+INPUT .\figs\intro-124.png
+INPUT .\figs\intro-124.png
+INPUT .\figs\intro-124.png
+INPUT .\figs\intro-124.png
+INPUT .\figs\intro-124.png
+INPUT .\figs\intro-125.png
+INPUT .\figs\intro-125.png
+INPUT .\figs\intro-125.png
+INPUT .\figs\intro-125.png
+INPUT .\figs\intro-125.png
+INPUT .\figs\intro-125.png
+INPUT .\figs\intro-125.png
+INPUT .\figs\intro-126.png
+INPUT .\figs\intro-126.png
+INPUT .\figs\intro-126.png
+INPUT .\figs\intro-126.png
+INPUT .\figs\intro-126.png
+INPUT .\figs\intro-126.png
+INPUT .\figs\intro-126.png
+INPUT .\figs\intro-127.png
+INPUT .\figs\intro-127.png
+INPUT .\figs\intro-127.png
+INPUT .\figs\intro-128.png
+INPUT .\figs\intro-128.png
+INPUT .\figs\intro-128.png
+INPUT .\figs\intro-128.png
+INPUT .\figs\intro-128.png
+INPUT .\figs\intro-128.png
+INPUT .\figs\intro-128.png
+INPUT .\figs\intro-129.png
+INPUT .\figs\intro-129.png
+INPUT .\figs\intro-129.png
+INPUT .\figs\intro-129.png
+INPUT .\figs\intro-129.png
+INPUT .\figs\intro-129.png
+INPUT .\figs\intro-129.png
+INPUT .\figs\intro-130.png
+INPUT .\figs\intro-130.png
+INPUT .\figs\intro-130.png
+INPUT .\figs\intro-130.png
+INPUT .\figs\intro-130.png
+INPUT .\figs\intro-130.png
+INPUT .\figs\intro-130.png
+INPUT .\figs\intro-131.png
+INPUT .\figs\intro-131.png
+INPUT .\figs\intro-131.png
+INPUT .\figs\intro-131.png
+INPUT .\figs\intro-131.png
+INPUT .\figs\intro-131.png
+INPUT .\figs\intro-131.png
+INPUT .\figs\intro-132.png
+INPUT .\figs\intro-132.png
+INPUT .\figs\intro-132.png
+INPUT .\figs\intro-132.png
+INPUT .\figs\intro-132.png
+INPUT .\figs\intro-132.png
+INPUT .\figs\intro-132.png
+INPUT .\figs\intro-133.png
+INPUT .\figs\intro-133.png
+INPUT .\figs\intro-133.png
+INPUT .\figs\intro-133.png
+INPUT .\figs\intro-133.png
+INPUT .\figs\intro-133.png
+INPUT .\figs\intro-133.png
+INPUT .\figs\intro-134.png
+INPUT .\figs\intro-134.png
+INPUT .\figs\intro-134.png
+INPUT .\figs\intro-134.png
+INPUT .\figs\intro-134.png
+INPUT .\figs\intro-134.png
+INPUT .\figs\intro-134.png
+INPUT .\figs\intro-135.png
+INPUT .\figs\intro-135.png
+INPUT .\figs\intro-135.png
+INPUT .\figs\intro-135.png
+INPUT .\figs\intro-135.png
+INPUT .\figs\intro-135.png
+INPUT .\figs\intro-135.png
+INPUT .\figs\intro-136.png
+INPUT .\figs\intro-136.png
+INPUT .\figs\intro-136.png
+INPUT .\figs\intro-136.png
+INPUT .\figs\intro-136.png
+INPUT .\figs\intro-136.png
+INPUT .\figs\intro-136.png
+INPUT .\figs\intro-137.png
+INPUT .\figs\intro-137.png
+INPUT .\figs\intro-137.png
+INPUT .\figs\intro-137.png
+INPUT .\figs\intro-137.png
+INPUT .\figs\intro-137.png
+INPUT .\figs\intro-137.png
+INPUT .\figs\intro-138.png
+INPUT .\figs\intro-138.png
+INPUT .\figs\intro-138.png
+INPUT .\figs\intro-139.png
+INPUT .\figs\intro-139.png
+INPUT .\figs\intro-139.png
+INPUT .\figs\intro-139.png
+INPUT .\figs\intro-139.png
+INPUT .\figs\intro-139.png
+INPUT .\figs\intro-139.png
+INPUT .\figs\intro-140.png
+INPUT .\figs\intro-140.png
+INPUT .\figs\intro-140.png
+INPUT .\figs\intro-140.png
+INPUT .\figs\intro-140.png
+INPUT .\figs\intro-140.png
+INPUT .\figs\intro-140.png
+INPUT .\figs\intro-141.png
+INPUT .\figs\intro-141.png
+INPUT .\figs\intro-141.png
+INPUT .\figs\intro-141.png
+INPUT .\figs\intro-141.png
+INPUT .\figs\intro-141.png
+INPUT .\figs\intro-141.png
+INPUT .\figs\intro-142.png
+INPUT .\figs\intro-142.png
+INPUT .\figs\intro-142.png
+INPUT .\figs\intro-142.png
+INPUT .\figs\intro-142.png
+INPUT .\figs\intro-142.png
+INPUT .\figs\intro-142.png
+INPUT .\figs\intro-143.png
+INPUT .\figs\intro-143.png
+INPUT .\figs\intro-143.png
+INPUT .\figs\intro-143.png
+INPUT .\figs\intro-143.png
+INPUT .\figs\intro-143.png
+INPUT .\figs\intro-143.png
+INPUT .\figs\intro-144.png
+INPUT .\figs\intro-144.png
+INPUT .\figs\intro-144.png
+INPUT .\figs\intro-144.png
+INPUT .\figs\intro-144.png
+INPUT .\figs\intro-144.png
+INPUT .\figs\intro-144.png
+INPUT .\figs\intro-145.png
+INPUT .\figs\intro-145.png
+INPUT .\figs\intro-145.png
+INPUT .\figs\intro-145.png
+INPUT .\figs\intro-145.png
+INPUT .\figs\intro-145.png
+INPUT .\figs\intro-145.png
+INPUT .\figs\intro-146.png
+INPUT .\figs\intro-146.png
+INPUT .\figs\intro-146.png
+INPUT .\figs\intro-146.png
+INPUT .\figs\intro-146.png
+INPUT .\figs\intro-146.png
+INPUT .\figs\intro-146.png
+INPUT .\figs\intro-147.png
+INPUT .\figs\intro-147.png
+INPUT .\figs\intro-147.png
+INPUT .\figs\intro-147.png
+INPUT .\figs\intro-147.png
+INPUT .\figs\intro-147.png
+INPUT .\figs\intro-147.png
+INPUT .\figs\intro-148.png
+INPUT .\figs\intro-148.png
+INPUT .\figs\intro-148.png
+INPUT .\figs\intro-148.png
+INPUT .\figs\intro-148.png
+INPUT .\figs\intro-148.png
+INPUT .\figs\intro-148.png
+INPUT .\figs\intro-149.png
+INPUT .\figs\intro-149.png
+INPUT .\figs\intro-149.png
+INPUT .\figs\intro-150.png
+INPUT .\figs\intro-150.png
+INPUT .\figs\intro-150.png
+INPUT .\figs\intro-150.png
+INPUT .\figs\intro-150.png
+INPUT .\figs\intro-150.png
+INPUT .\figs\intro-150.png
+INPUT .\figs\intro-151.png
+INPUT .\figs\intro-151.png
+INPUT .\figs\intro-151.png
+INPUT .\figs\intro-151.png
+INPUT .\figs\intro-151.png
+INPUT .\figs\intro-151.png
+INPUT .\figs\intro-151.png
+INPUT .\figs\intro-152.png
+INPUT .\figs\intro-152.png
+INPUT .\figs\intro-152.png
+INPUT .\figs\intro-152.png
+INPUT .\figs\intro-152.png
+INPUT .\figs\intro-152.png
+INPUT .\figs\intro-152.png
+INPUT .\figs\intro-153.png
+INPUT .\figs\intro-153.png
+INPUT .\figs\intro-153.png
+INPUT .\figs\intro-153.png
+INPUT .\figs\intro-153.png
+INPUT .\figs\intro-153.png
+INPUT .\figs\intro-153.png
+INPUT .\figs\intro-154.png
+INPUT .\figs\intro-154.png
+INPUT .\figs\intro-154.png
+INPUT .\figs\intro-154.png
+INPUT .\figs\intro-154.png
+INPUT .\figs\intro-154.png
+INPUT .\figs\intro-154.png
+INPUT .\figs\intro-155.png
+INPUT .\figs\intro-155.png
+INPUT .\figs\intro-155.png
+INPUT .\figs\intro-155.png
+INPUT .\figs\intro-155.png
+INPUT .\figs\intro-155.png
+INPUT .\figs\intro-155.png
+INPUT .\figs\intro-156.png
+INPUT .\figs\intro-156.png
+INPUT .\figs\intro-156.png
+INPUT .\figs\intro-156.png
+INPUT .\figs\intro-156.png
+INPUT .\figs\intro-156.png
+INPUT .\figs\intro-156.png
+INPUT .\figs\intro-157.png
+INPUT .\figs\intro-157.png
+INPUT .\figs\intro-157.png
+INPUT .\figs\intro-157.png
+INPUT .\figs\intro-157.png
+INPUT .\figs\intro-157.png
+INPUT .\figs\intro-157.png
+INPUT .\figs\intro-158.png
+INPUT .\figs\intro-158.png
+INPUT .\figs\intro-158.png
+INPUT .\figs\intro-158.png
+INPUT .\figs\intro-158.png
+INPUT .\figs\intro-158.png
+INPUT .\figs\intro-158.png
+INPUT .\figs\intro-159.png
+INPUT .\figs\intro-159.png
+INPUT .\figs\intro-159.png
+INPUT .\figs\intro-159.png
+INPUT .\figs\intro-159.png
+INPUT .\figs\intro-159.png
+INPUT .\figs\intro-159.png
+INPUT .\figs\intro-160.png
+INPUT .\figs\intro-160.png
+INPUT .\figs\intro-160.png
+INPUT .\figs\intro-161.png
+INPUT .\figs\intro-161.png
+INPUT .\figs\intro-161.png
+INPUT .\figs\intro-161.png
+INPUT .\figs\intro-161.png
+INPUT .\figs\intro-161.png
+INPUT .\figs\intro-161.png
+INPUT .\figs\intro-162.png
+INPUT .\figs\intro-162.png
+INPUT .\figs\intro-162.png
+INPUT .\figs\intro-162.png
+INPUT .\figs\intro-162.png
+INPUT .\figs\intro-162.png
+INPUT .\figs\intro-162.png
+INPUT .\figs\intro-163.png
+INPUT .\figs\intro-163.png
+INPUT .\figs\intro-163.png
+INPUT .\figs\intro-163.png
+INPUT .\figs\intro-163.png
+INPUT .\figs\intro-163.png
+INPUT .\figs\intro-163.png
+INPUT .\figs\intro-164.png
+INPUT .\figs\intro-164.png
+INPUT .\figs\intro-164.png
+INPUT .\figs\intro-164.png
+INPUT .\figs\intro-164.png
+INPUT .\figs\intro-164.png
+INPUT .\figs\intro-164.png
+INPUT .\figs\intro-165.png
+INPUT .\figs\intro-165.png
+INPUT .\figs\intro-165.png
+INPUT .\figs\intro-165.png
+INPUT .\figs\intro-165.png
+INPUT .\figs\intro-165.png
+INPUT .\figs\intro-165.png
+INPUT .\figs\intro-166.png
+INPUT .\figs\intro-166.png
+INPUT .\figs\intro-166.png
+INPUT .\figs\intro-166.png
+INPUT .\figs\intro-166.png
+INPUT .\figs\intro-166.png
+INPUT .\figs\intro-166.png
+INPUT .\figs\intro-167.png
+INPUT .\figs\intro-167.png
+INPUT .\figs\intro-167.png
+INPUT .\figs\intro-167.png
+INPUT .\figs\intro-167.png
+INPUT .\figs\intro-167.png
+INPUT .\figs\intro-167.png
+INPUT .\figs\intro-168.png
+INPUT .\figs\intro-168.png
+INPUT .\figs\intro-168.png
+INPUT .\figs\intro-168.png
+INPUT .\figs\intro-168.png
+INPUT .\figs\intro-168.png
+INPUT .\figs\intro-168.png
+INPUT .\figs\intro-169.png
+INPUT .\figs\intro-169.png
+INPUT .\figs\intro-169.png
+INPUT .\figs\intro-169.png
+INPUT .\figs\intro-169.png
+INPUT .\figs\intro-169.png
+INPUT .\figs\intro-169.png
+INPUT .\figs\intro-170.png
+INPUT .\figs\intro-170.png
+INPUT .\figs\intro-170.png
+INPUT .\figs\intro-170.png
+INPUT .\figs\intro-170.png
+INPUT .\figs\intro-170.png
+INPUT .\figs\intro-170.png
+INPUT .\figs\intro-171.png
+INPUT .\figs\intro-171.png
+INPUT .\figs\intro-171.png
+INPUT .\figs\intro-172.png
+INPUT .\figs\intro-172.png
+INPUT .\figs\intro-172.png
+INPUT .\figs\intro-172.png
+INPUT .\figs\intro-172.png
+INPUT .\figs\intro-172.png
+INPUT .\figs\intro-172.png
+INPUT .\figs\intro-173.png
+INPUT .\figs\intro-173.png
+INPUT .\figs\intro-173.png
+INPUT .\figs\intro-173.png
+INPUT .\figs\intro-173.png
+INPUT .\figs\intro-173.png
+INPUT .\figs\intro-173.png
+INPUT .\figs\intro-174.png
+INPUT .\figs\intro-174.png
+INPUT .\figs\intro-174.png
+INPUT .\figs\intro-174.png
+INPUT .\figs\intro-174.png
+INPUT .\figs\intro-174.png
+INPUT .\figs\intro-174.png
+INPUT .\figs\intro-175.png
+INPUT .\figs\intro-175.png
+INPUT .\figs\intro-175.png
+INPUT .\figs\intro-175.png
+INPUT .\figs\intro-175.png
+INPUT .\figs\intro-175.png
+INPUT .\figs\intro-175.png
+INPUT .\figs\intro-176.png
+INPUT .\figs\intro-176.png
+INPUT .\figs\intro-176.png
+INPUT .\figs\intro-176.png
+INPUT .\figs\intro-176.png
+INPUT .\figs\intro-176.png
+INPUT .\figs\intro-176.png
+INPUT .\figs\intro-177.png
+INPUT .\figs\intro-177.png
+INPUT .\figs\intro-177.png
+INPUT .\figs\intro-177.png
+INPUT .\figs\intro-177.png
+INPUT .\figs\intro-177.png
+INPUT .\figs\intro-177.png
+INPUT .\figs\intro-178.png
+INPUT .\figs\intro-178.png
+INPUT .\figs\intro-178.png
+INPUT .\figs\intro-178.png
+INPUT .\figs\intro-178.png
+INPUT .\figs\intro-178.png
+INPUT .\figs\intro-178.png
+INPUT .\figs\intro-179.png
+INPUT .\figs\intro-179.png
+INPUT .\figs\intro-179.png
+INPUT .\figs\intro-179.png
+INPUT .\figs\intro-179.png
+INPUT .\figs\intro-179.png
+INPUT .\figs\intro-179.png
+INPUT .\figs\intro-180.png
+INPUT .\figs\intro-180.png
+INPUT .\figs\intro-180.png
+INPUT .\figs\intro-180.png
+INPUT .\figs\intro-180.png
+INPUT .\figs\intro-180.png
+INPUT .\figs\intro-180.png
+INPUT .\figs\intro-181.png
+INPUT .\figs\intro-181.png
+INPUT .\figs\intro-181.png
+INPUT .\figs\intro-181.png
+INPUT .\figs\intro-181.png
+INPUT .\figs\intro-181.png
+INPUT .\figs\intro-181.png
+INPUT .\figs\intro-182.png
+INPUT .\figs\intro-182.png
+INPUT .\figs\intro-182.png
+INPUT .\figs\intro-183.png
+INPUT .\figs\intro-183.png
+INPUT .\figs\intro-183.png
+INPUT .\figs\intro-183.png
+INPUT .\figs\intro-183.png
+INPUT .\figs\intro-183.png
+INPUT .\figs\intro-183.png
+INPUT .\figs\intro-184.png
+INPUT .\figs\intro-184.png
+INPUT .\figs\intro-184.png
+INPUT .\figs\intro-184.png
+INPUT .\figs\intro-184.png
+INPUT .\figs\intro-184.png
+INPUT .\figs\intro-184.png
+INPUT .\figs\intro-185.png
+INPUT .\figs\intro-185.png
+INPUT .\figs\intro-185.png
+INPUT .\figs\intro-185.png
+INPUT .\figs\intro-185.png
+INPUT .\figs\intro-185.png
+INPUT .\figs\intro-185.png
+INPUT .\figs\intro-186.png
+INPUT .\figs\intro-186.png
+INPUT .\figs\intro-186.png
+INPUT .\figs\intro-186.png
+INPUT .\figs\intro-186.png
+INPUT .\figs\intro-186.png
+INPUT .\figs\intro-186.png
+INPUT .\figs\intro-187.png
+INPUT .\figs\intro-187.png
+INPUT .\figs\intro-187.png
+INPUT .\figs\intro-187.png
+INPUT .\figs\intro-187.png
+INPUT .\figs\intro-187.png
+INPUT .\figs\intro-187.png
+INPUT .\figs\intro-188.png
+INPUT .\figs\intro-188.png
+INPUT .\figs\intro-188.png
+INPUT .\figs\intro-188.png
+INPUT .\figs\intro-188.png
+INPUT .\figs\intro-188.png
+INPUT .\figs\intro-188.png
+INPUT .\figs\intro-189.png
+INPUT .\figs\intro-189.png
+INPUT .\figs\intro-189.png
+INPUT .\figs\intro-189.png
+INPUT .\figs\intro-189.png
+INPUT .\figs\intro-189.png
+INPUT .\figs\intro-189.png
+INPUT .\figs\intro-190.png
+INPUT .\figs\intro-190.png
+INPUT .\figs\intro-190.png
+INPUT .\figs\intro-190.png
+INPUT .\figs\intro-190.png
+INPUT .\figs\intro-190.png
+INPUT .\figs\intro-190.png
+INPUT .\figs\intro-191.png
+INPUT .\figs\intro-191.png
+INPUT .\figs\intro-191.png
+INPUT .\figs\intro-191.png
+INPUT .\figs\intro-191.png
+INPUT .\figs\intro-191.png
+INPUT .\figs\intro-191.png
+INPUT .\figs\intro-192.png
+INPUT .\figs\intro-192.png
+INPUT .\figs\intro-192.png
+INPUT .\figs\intro-192.png
+INPUT .\figs\intro-192.png
+INPUT .\figs\intro-192.png
+INPUT .\figs\intro-192.png
+INPUT .\figs\intro-193.png
+INPUT .\figs\intro-193.png
+INPUT .\figs\intro-193.png
+INPUT .\figs\intro-194.png
+INPUT .\figs\intro-194.png
+INPUT .\figs\intro-194.png
+INPUT .\figs\intro-194.png
+INPUT .\figs\intro-194.png
+INPUT .\figs\intro-194.png
+INPUT .\figs\intro-194.png
+INPUT .\figs\intro-195.png
+INPUT .\figs\intro-195.png
+INPUT .\figs\intro-195.png
+INPUT .\figs\intro-195.png
+INPUT .\figs\intro-195.png
+INPUT .\figs\intro-195.png
+INPUT .\figs\intro-195.png
+INPUT .\figs\intro-196.png
+INPUT .\figs\intro-196.png
+INPUT .\figs\intro-196.png
+INPUT .\figs\intro-196.png
+INPUT .\figs\intro-196.png
+INPUT .\figs\intro-196.png
+INPUT .\figs\intro-196.png
+INPUT .\figs\intro-197.png
+INPUT .\figs\intro-197.png
+INPUT .\figs\intro-197.png
+INPUT .\figs\intro-197.png
+INPUT .\figs\intro-197.png
+INPUT .\figs\intro-197.png
+INPUT .\figs\intro-197.png
+INPUT .\figs\intro-198.png
+INPUT .\figs\intro-198.png
+INPUT .\figs\intro-198.png
+INPUT .\figs\intro-198.png
+INPUT .\figs\intro-198.png
+INPUT .\figs\intro-198.png
+INPUT .\figs\intro-198.png
+INPUT .\figs\intro-199.png
+INPUT .\figs\intro-199.png
+INPUT .\figs\intro-199.png
+INPUT .\figs\intro-199.png
+INPUT .\figs\intro-199.png
+INPUT .\figs\intro-199.png
+INPUT .\figs\intro-199.png
+INPUT .\figs\intro-200.png
+INPUT .\figs\intro-200.png
+INPUT .\figs\intro-200.png
+INPUT .\figs\intro-200.png
+INPUT .\figs\intro-200.png
+INPUT .\figs\intro-200.png
+INPUT .\figs\intro-200.png
+INPUT .\figs\intro-201.png
+INPUT .\figs\intro-201.png
+INPUT .\figs\intro-201.png
+INPUT .\figs\intro-201.png
+INPUT .\figs\intro-201.png
+INPUT .\figs\intro-201.png
+INPUT .\figs\intro-201.png
+INPUT .\figs\intro-202.png
+INPUT .\figs\intro-202.png
+INPUT .\figs\intro-202.png
+INPUT .\figs\intro-202.png
+INPUT .\figs\intro-202.png
+INPUT .\figs\intro-202.png
+INPUT .\figs\intro-202.png
+INPUT .\figs\intro-203.png
+INPUT .\figs\intro-203.png
+INPUT .\figs\intro-203.png
+INPUT .\figs\intro-203.png
+INPUT .\figs\intro-203.png
+INPUT .\figs\intro-203.png
+INPUT .\figs\intro-203.png
+INPUT .\figs\intro-204.png
+INPUT .\figs\intro-204.png
+INPUT .\figs\intro-204.png
+INPUT .\figs\intro-205.png
+INPUT .\figs\intro-205.png
+INPUT .\figs\intro-205.png
+INPUT .\figs\intro-205.png
+INPUT .\figs\intro-205.png
+INPUT .\figs\intro-205.png
+INPUT .\figs\intro-205.png
+INPUT .\figs\intro-206.png
+INPUT .\figs\intro-206.png
+INPUT .\figs\intro-206.png
+INPUT .\figs\intro-206.png
+INPUT .\figs\intro-206.png
+INPUT .\figs\intro-206.png
+INPUT .\figs\intro-206.png
+INPUT .\figs\intro-207.png
+INPUT .\figs\intro-207.png
+INPUT .\figs\intro-207.png
+INPUT .\figs\intro-207.png
+INPUT .\figs\intro-207.png
+INPUT .\figs\intro-207.png
+INPUT .\figs\intro-207.png
+INPUT .\figs\intro-208.png
+INPUT .\figs\intro-208.png
+INPUT .\figs\intro-208.png
+INPUT .\figs\intro-208.png
+INPUT .\figs\intro-208.png
+INPUT .\figs\intro-208.png
+INPUT .\figs\intro-208.png
+INPUT .\figs\intro-209.png
+INPUT .\figs\intro-209.png
+INPUT .\figs\intro-209.png
+INPUT .\figs\intro-209.png
+INPUT .\figs\intro-209.png
+INPUT .\figs\intro-209.png
+INPUT .\figs\intro-209.png
+INPUT .\figs\intro-210.png
+INPUT .\figs\intro-210.png
+INPUT .\figs\intro-210.png
+INPUT .\figs\intro-210.png
+INPUT .\figs\intro-210.png
+INPUT .\figs\intro-210.png
+INPUT .\figs\intro-210.png
+INPUT .\figs\intro-211.png
+INPUT .\figs\intro-211.png
+INPUT .\figs\intro-211.png
+INPUT .\figs\intro-211.png
+INPUT .\figs\intro-211.png
+INPUT .\figs\intro-211.png
+INPUT .\figs\intro-211.png
+INPUT .\figs\intro-212.png
+INPUT .\figs\intro-212.png
+INPUT .\figs\intro-212.png
+INPUT .\figs\intro-212.png
+INPUT .\figs\intro-212.png
+INPUT .\figs\intro-212.png
+INPUT .\figs\intro-212.png
+INPUT .\figs\intro-213.png
+INPUT .\figs\intro-213.png
+INPUT .\figs\intro-213.png
+INPUT .\figs\intro-213.png
+INPUT .\figs\intro-213.png
+INPUT .\figs\intro-213.png
+INPUT .\figs\intro-213.png
+INPUT .\figs\intro-214.png
+INPUT .\figs\intro-214.png
+INPUT .\figs\intro-214.png
+INPUT .\figs\intro-214.png
+INPUT .\figs\intro-214.png
+INPUT .\figs\intro-214.png
+INPUT .\figs\intro-214.png
+INPUT .\figs\intro-215.png
+INPUT .\figs\intro-215.png
+INPUT .\figs\intro-215.png
+INPUT .\figs\intro-216.png
+INPUT .\figs\intro-216.png
+INPUT .\figs\intro-216.png
+INPUT .\figs\intro-216.png
+INPUT .\figs\intro-216.png
+INPUT .\figs\intro-216.png
+INPUT .\figs\intro-216.png
+INPUT .\figs\intro-217.png
+INPUT .\figs\intro-217.png
+INPUT .\figs\intro-217.png
+INPUT .\figs\intro-217.png
+INPUT .\figs\intro-217.png
+INPUT .\figs\intro-217.png
+INPUT .\figs\intro-217.png
+INPUT .\figs\intro-218.png
+INPUT .\figs\intro-218.png
+INPUT .\figs\intro-218.png
+INPUT .\figs\intro-218.png
+INPUT .\figs\intro-218.png
+INPUT .\figs\intro-218.png
+INPUT .\figs\intro-218.png
+INPUT .\figs\intro-219.png
+INPUT .\figs\intro-219.png
+INPUT .\figs\intro-219.png
+INPUT .\figs\intro-219.png
+INPUT .\figs\intro-219.png
+INPUT .\figs\intro-219.png
+INPUT .\figs\intro-219.png
+INPUT .\figs\intro-220.png
+INPUT .\figs\intro-220.png
+INPUT .\figs\intro-220.png
+INPUT .\figs\intro-220.png
+INPUT .\figs\intro-220.png
+INPUT .\figs\intro-220.png
+INPUT .\figs\intro-220.png
+INPUT .\figs\intro-221.png
+INPUT .\figs\intro-221.png
+INPUT .\figs\intro-221.png
+INPUT .\figs\intro-221.png
+INPUT .\figs\intro-221.png
+INPUT .\figs\intro-221.png
+INPUT .\figs\intro-221.png
+INPUT .\figs\intro-222.png
+INPUT .\figs\intro-222.png
+INPUT .\figs\intro-222.png
+INPUT .\figs\intro-222.png
+INPUT .\figs\intro-222.png
+INPUT .\figs\intro-222.png
+INPUT .\figs\intro-222.png
+INPUT .\figs\intro-223.png
+INPUT .\figs\intro-223.png
+INPUT .\figs\intro-223.png
+INPUT .\figs\intro-223.png
+INPUT .\figs\intro-223.png
+INPUT .\figs\intro-223.png
+INPUT .\figs\intro-223.png
+INPUT .\figs\intro-224.png
+INPUT .\figs\intro-224.png
+INPUT .\figs\intro-224.png
+INPUT .\figs\intro-224.png
+INPUT .\figs\intro-224.png
+INPUT .\figs\intro-224.png
+INPUT .\figs\intro-224.png
+INPUT .\figs\intro-225.png
+INPUT .\figs\intro-225.png
+INPUT .\figs\intro-225.png
+INPUT .\figs\intro-225.png
+INPUT .\figs\intro-225.png
+INPUT .\figs\intro-225.png
+INPUT .\figs\intro-225.png
+INPUT .\figs\intro-226.png
+INPUT .\figs\intro-226.png
+INPUT .\figs\intro-226.png
+INPUT .\figs\intro-227.png
+INPUT .\figs\intro-227.png
+INPUT .\figs\intro-227.png
+INPUT .\figs\intro-227.png
+INPUT .\figs\intro-227.png
+INPUT .\figs\intro-227.png
+INPUT .\figs\intro-227.png
+INPUT .\figs\intro-228.png
+INPUT .\figs\intro-228.png
+INPUT .\figs\intro-228.png
+INPUT .\figs\intro-228.png
+INPUT .\figs\intro-228.png
+INPUT .\figs\intro-228.png
+INPUT .\figs\intro-228.png
+INPUT .\figs\intro-229.png
+INPUT .\figs\intro-229.png
+INPUT .\figs\intro-229.png
+INPUT .\figs\intro-229.png
+INPUT .\figs\intro-229.png
+INPUT .\figs\intro-229.png
+INPUT .\figs\intro-229.png
+INPUT .\figs\intro-230.png
+INPUT .\figs\intro-230.png
+INPUT .\figs\intro-230.png
+INPUT .\figs\intro-230.png
+INPUT .\figs\intro-230.png
+INPUT .\figs\intro-230.png
+INPUT .\figs\intro-230.png
+INPUT .\figs\intro-231.png
+INPUT .\figs\intro-231.png
+INPUT .\figs\intro-231.png
+INPUT .\figs\intro-231.png
+INPUT .\figs\intro-231.png
+INPUT .\figs\intro-231.png
+INPUT .\figs\intro-231.png
+INPUT .\figs\intro-232.png
+INPUT .\figs\intro-232.png
+INPUT .\figs\intro-232.png
+INPUT .\figs\intro-232.png
+INPUT .\figs\intro-232.png
+INPUT .\figs\intro-232.png
+INPUT .\figs\intro-232.png
+INPUT .\figs\intro-233.png
+INPUT .\figs\intro-233.png
+INPUT .\figs\intro-233.png
+INPUT .\figs\intro-233.png
+INPUT .\figs\intro-233.png
+INPUT .\figs\intro-233.png
+INPUT .\figs\intro-233.png
+INPUT .\figs\intro-234.png
+INPUT .\figs\intro-234.png
+INPUT .\figs\intro-234.png
+INPUT .\figs\intro-234.png
+INPUT .\figs\intro-234.png
+INPUT .\figs\intro-234.png
+INPUT .\figs\intro-234.png
+INPUT .\figs\intro-235.png
+INPUT .\figs\intro-235.png
+INPUT .\figs\intro-235.png
+INPUT .\figs\intro-235.png
+INPUT .\figs\intro-235.png
+INPUT .\figs\intro-235.png
+INPUT .\figs\intro-235.png
+INPUT .\figs\intro-236.png
+INPUT .\figs\intro-236.png
+INPUT .\figs\intro-236.png
+INPUT .\figs\intro-236.png
+INPUT .\figs\intro-236.png
+INPUT .\figs\intro-236.png
+INPUT .\figs\intro-236.png
+INPUT .\figs\intro-237.png
+INPUT .\figs\intro-237.png
+INPUT .\figs\intro-237.png
+INPUT .\figs\intro-238.png
+INPUT .\figs\intro-238.png
+INPUT .\figs\intro-238.png
+INPUT .\figs\intro-238.png
+INPUT .\figs\intro-238.png
+INPUT .\figs\intro-238.png
+INPUT .\figs\intro-238.png
+INPUT .\figs\intro-239.png
+INPUT .\figs\intro-239.png
+INPUT .\figs\intro-239.png
+INPUT .\figs\intro-239.png
+INPUT .\figs\intro-239.png
+INPUT .\figs\intro-239.png
+INPUT .\figs\intro-239.png
+INPUT .\figs\intro-240.png
+INPUT .\figs\intro-240.png
+INPUT .\figs\intro-240.png
+INPUT .\figs\intro-240.png
+INPUT .\figs\intro-240.png
+INPUT .\figs\intro-240.png
+INPUT .\figs\intro-240.png
+INPUT .\figs\intro-241.png
+INPUT .\figs\intro-241.png
+INPUT .\figs\intro-241.png
+INPUT .\figs\intro-241.png
+INPUT .\figs\intro-241.png
+INPUT .\figs\intro-241.png
+INPUT .\figs\intro-241.png
+INPUT .\figs\intro-242.png
+INPUT .\figs\intro-242.png
+INPUT .\figs\intro-242.png
+INPUT .\figs\intro-242.png
+INPUT .\figs\intro-242.png
+INPUT .\figs\intro-242.png
+INPUT .\figs\intro-242.png
+INPUT .\figs\intro-243.png
+INPUT .\figs\intro-243.png
+INPUT .\figs\intro-243.png
+INPUT .\figs\intro-243.png
+INPUT .\figs\intro-243.png
+INPUT .\figs\intro-243.png
+INPUT .\figs\intro-243.png
+INPUT .\figs\intro-244.png
+INPUT .\figs\intro-244.png
+INPUT .\figs\intro-244.png
+INPUT .\figs\intro-244.png
+INPUT .\figs\intro-244.png
+INPUT .\figs\intro-244.png
+INPUT .\figs\intro-244.png
+INPUT .\figs\intro-245.png
+INPUT .\figs\intro-245.png
+INPUT .\figs\intro-245.png
+INPUT .\figs\intro-245.png
+INPUT .\figs\intro-245.png
+INPUT .\figs\intro-245.png
+INPUT .\figs\intro-245.png
+INPUT .\figs\intro-246.png
+INPUT .\figs\intro-246.png
+INPUT .\figs\intro-246.png
+INPUT .\figs\intro-246.png
+INPUT .\figs\intro-246.png
+INPUT .\figs\intro-246.png
+INPUT .\figs\intro-246.png
+INPUT .\figs\intro-247.png
+INPUT .\figs\intro-247.png
+INPUT .\figs\intro-247.png
+INPUT .\figs\intro-247.png
+INPUT .\figs\intro-247.png
+INPUT .\figs\intro-247.png
+INPUT .\figs\intro-247.png
+INPUT .\figs\intro-248.png
+INPUT .\figs\intro-248.png
+INPUT .\figs\intro-248.png
+INPUT .\figs\intro-249.png
+INPUT .\figs\intro-249.png
+INPUT .\figs\intro-249.png
+INPUT .\figs\intro-249.png
+INPUT .\figs\intro-249.png
+INPUT .\figs\intro-249.png
+INPUT .\figs\intro-249.png
+INPUT .\figs\intro-250.png
+INPUT .\figs\intro-250.png
+INPUT .\figs\intro-250.png
+INPUT .\figs\intro-250.png
+INPUT .\figs\intro-250.png
+INPUT .\figs\intro-250.png
+INPUT .\figs\intro-250.png
+INPUT .\figs\intro-251.png
+INPUT .\figs\intro-251.png
+INPUT .\figs\intro-251.png
+INPUT .\figs\intro-251.png
+INPUT .\figs\intro-251.png
+INPUT .\figs\intro-251.png
+INPUT .\figs\intro-251.png
+INPUT .\figs\intro-252.png
+INPUT .\figs\intro-252.png
+INPUT .\figs\intro-252.png
+INPUT .\figs\intro-252.png
+INPUT .\figs\intro-252.png
+INPUT .\figs\intro-252.png
+INPUT .\figs\intro-252.png
+INPUT .\figs\intro-253.png
+INPUT .\figs\intro-253.png
+INPUT .\figs\intro-253.png
+INPUT .\figs\intro-253.png
+INPUT .\figs\intro-253.png
+INPUT .\figs\intro-253.png
+INPUT .\figs\intro-253.png
+INPUT .\figs\intro-254.png
+INPUT .\figs\intro-254.png
+INPUT .\figs\intro-254.png
+INPUT .\figs\intro-254.png
+INPUT .\figs\intro-254.png
+INPUT .\figs\intro-254.png
+INPUT .\figs\intro-254.png
+INPUT .\figs\intro-255.png
+INPUT .\figs\intro-255.png
+INPUT .\figs\intro-255.png
+INPUT .\figs\intro-255.png
+INPUT .\figs\intro-255.png
+INPUT .\figs\intro-255.png
+INPUT .\figs\intro-255.png
+INPUT .\figs\intro-256.png
+INPUT .\figs\intro-256.png
+INPUT .\figs\intro-256.png
+INPUT .\figs\intro-256.png
+INPUT .\figs\intro-256.png
+INPUT .\figs\intro-256.png
+INPUT .\figs\intro-256.png
+INPUT .\figs\intro-257.png
+INPUT .\figs\intro-257.png
+INPUT .\figs\intro-257.png
+INPUT .\figs\intro-257.png
+INPUT .\figs\intro-257.png
+INPUT .\figs\intro-257.png
+INPUT .\figs\intro-257.png
+INPUT .\figs\intro-258.png
+INPUT .\figs\intro-258.png
+INPUT .\figs\intro-258.png
+INPUT .\figs\intro-258.png
+INPUT .\figs\intro-258.png
+INPUT .\figs\intro-258.png
+INPUT .\figs\intro-258.png
+INPUT .\figs\intro-259.png
+INPUT .\figs\intro-259.png
+INPUT .\figs\intro-259.png
+INPUT .\figs\intro-260.png
+INPUT .\figs\intro-260.png
+INPUT .\figs\intro-260.png
+INPUT .\figs\intro-260.png
+INPUT .\figs\intro-260.png
+INPUT .\figs\intro-260.png
+INPUT .\figs\intro-260.png
+INPUT .\figs\intro-261.png
+INPUT .\figs\intro-261.png
+INPUT .\figs\intro-261.png
+INPUT .\figs\intro-261.png
+INPUT .\figs\intro-261.png
+INPUT .\figs\intro-261.png
+INPUT .\figs\intro-261.png
+INPUT .\figs\intro-262.png
+INPUT .\figs\intro-262.png
+INPUT .\figs\intro-262.png
+INPUT .\figs\intro-262.png
+INPUT .\figs\intro-262.png
+INPUT .\figs\intro-262.png
+INPUT .\figs\intro-262.png
+INPUT .\figs\intro-263.png
+INPUT .\figs\intro-263.png
+INPUT .\figs\intro-263.png
+INPUT .\figs\intro-263.png
+INPUT .\figs\intro-263.png
+INPUT .\figs\intro-263.png
+INPUT .\figs\intro-263.png
+INPUT .\figs\intro-264.png
+INPUT .\figs\intro-264.png
+INPUT .\figs\intro-264.png
+INPUT .\figs\intro-264.png
+INPUT .\figs\intro-264.png
+INPUT .\figs\intro-264.png
+INPUT .\figs\intro-264.png
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmtt8.tfm
+INPUT .\figs\meter-0.png
+INPUT .\figs\meter-0.png
+INPUT .\figs\meter-0.png
+INPUT .\figs\meter-0.png
+INPUT .\figs\meter-0.png
+INPUT .\figs\meter-0.png
+INPUT .\figs\meter-0.png
+INPUT .\figs\meter-1.png
+INPUT .\figs\meter-1.png
+INPUT .\figs\meter-1.png
+INPUT .\figs\meter-1.png
+INPUT .\figs\meter-1.png
+INPUT .\figs\meter-1.png
+INPUT .\figs\meter-1.png
+INPUT .\figs\meter-2.png
+INPUT .\figs\meter-2.png
+INPUT .\figs\meter-2.png
+INPUT .\figs\meter-2.png
+INPUT .\figs\meter-2.png
+INPUT .\figs\meter-2.png
+INPUT .\figs\meter-2.png
+INPUT .\figs\meter-3.png
+INPUT .\figs\meter-3.png
+INPUT .\figs\meter-3.png
+INPUT .\figs\meter-3.png
+INPUT .\figs\meter-3.png
+INPUT .\figs\meter-3.png
+INPUT .\figs\meter-3.png
+INPUT .\figs\meter-4.png
+INPUT .\figs\meter-4.png
+INPUT .\figs\meter-4.png
+INPUT .\figs\meter-4.png
+INPUT .\figs\meter-4.png
+INPUT .\figs\meter-4.png
+INPUT .\figs\meter-4.png
+INPUT .\figs\meter-5.png
+INPUT .\figs\meter-5.png
+INPUT .\figs\meter-5.png
+INPUT .\figs\meter-6.png
+INPUT .\figs\meter-6.png
+INPUT .\figs\meter-6.png
+INPUT .\figs\meter-6.png
+INPUT .\figs\meter-6.png
+INPUT .\figs\meter-6.png
+INPUT .\figs\meter-6.png
+INPUT .\figs\meter-7.png
+INPUT .\figs\meter-7.png
+INPUT .\figs\meter-7.png
+INPUT .\figs\meter-7.png
+INPUT .\figs\meter-7.png
+INPUT .\figs\meter-7.png
+INPUT .\figs\meter-7.png
+INPUT .\figs\meter-8.png
+INPUT .\figs\meter-8.png
+INPUT .\figs\meter-8.png
+INPUT .\figs\meter-8.png
+INPUT .\figs\meter-8.png
+INPUT .\figs\meter-8.png
+INPUT .\figs\meter-8.png
+INPUT .\figs\meter-9.png
+INPUT .\figs\meter-9.png
+INPUT .\figs\meter-9.png
+INPUT .\figs\meter-9.png
+INPUT .\figs\meter-9.png
+INPUT .\figs\meter-9.png
+INPUT .\figs\meter-9.png
+INPUT .\figs\meter-10.png
+INPUT .\figs\meter-10.png
+INPUT .\figs\meter-10.png
+INPUT .\figs\meter-10.png
+INPUT .\figs\meter-10.png
+INPUT .\figs\meter-10.png
+INPUT .\figs\meter-10.png
+INPUT .\figs\meter-11.png
+INPUT .\figs\meter-11.png
+INPUT .\figs\meter-11.png
+INPUT .\figs\meter-11.png
+INPUT .\figs\meter-11.png
+INPUT .\figs\meter-11.png
+INPUT .\figs\meter-11.png
+INPUT .\figs\meter-12.png
+INPUT .\figs\meter-12.png
+INPUT .\figs\meter-12.png
+INPUT .\figs\meter-12.png
+INPUT .\figs\meter-12.png
+INPUT .\figs\meter-12.png
+INPUT .\figs\meter-12.png
+INPUT .\figs\meter-13.png
+INPUT .\figs\meter-13.png
+INPUT .\figs\meter-13.png
+INPUT .\figs\meter-13.png
+INPUT .\figs\meter-13.png
+INPUT .\figs\meter-13.png
+INPUT .\figs\meter-13.png
+INPUT .\figs\meter-14.png
+INPUT .\figs\meter-14.png
+INPUT .\figs\meter-14.png
+INPUT .\figs\meter-14.png
+INPUT .\figs\meter-14.png
+INPUT .\figs\meter-14.png
+INPUT .\figs\meter-14.png
+INPUT .\figs\meter-15.png
+INPUT .\figs\meter-15.png
+INPUT .\figs\meter-15.png
+INPUT .\figs\meter-15.png
+INPUT .\figs\meter-15.png
+INPUT .\figs\meter-15.png
+INPUT .\figs\meter-15.png
+INPUT .\figs\meter-16.png
+INPUT .\figs\meter-16.png
+INPUT .\figs\meter-16.png
+INPUT .\figs\meter-17.png
+INPUT .\figs\meter-17.png
+INPUT .\figs\meter-17.png
+INPUT .\figs\meter-17.png
+INPUT .\figs\meter-17.png
+INPUT .\figs\meter-17.png
+INPUT .\figs\meter-17.png
+INPUT .\figs\meter-18.png
+INPUT .\figs\meter-18.png
+INPUT .\figs\meter-18.png
+INPUT .\figs\meter-18.png
+INPUT .\figs\meter-18.png
+INPUT .\figs\meter-18.png
+INPUT .\figs\meter-18.png
+INPUT .\figs\meter-19.png
+INPUT .\figs\meter-19.png
+INPUT .\figs\meter-19.png
+INPUT .\figs\meter-19.png
+INPUT .\figs\meter-19.png
+INPUT .\figs\meter-19.png
+INPUT .\figs\meter-19.png
+INPUT .\figs\meter-20.png
+INPUT .\figs\meter-20.png
+INPUT .\figs\meter-20.png
+INPUT .\figs\meter-20.png
+INPUT .\figs\meter-20.png
+INPUT .\figs\meter-20.png
+INPUT .\figs\meter-20.png
+INPUT .\figs\meter-21.png
+INPUT .\figs\meter-21.png
+INPUT .\figs\meter-21.png
+INPUT .\figs\meter-21.png
+INPUT .\figs\meter-21.png
+INPUT .\figs\meter-21.png
+INPUT .\figs\meter-21.png
+INPUT .\figs\meter-22.png
+INPUT .\figs\meter-22.png
+INPUT .\figs\meter-22.png
+INPUT .\figs\meter-22.png
+INPUT .\figs\meter-22.png
+INPUT .\figs\meter-22.png
+INPUT .\figs\meter-22.png
+INPUT .\figs\meter-23.png
+INPUT .\figs\meter-23.png
+INPUT .\figs\meter-23.png
+INPUT .\figs\meter-23.png
+INPUT .\figs\meter-23.png
+INPUT .\figs\meter-23.png
+INPUT .\figs\meter-23.png
+INPUT .\figs\meter-24.png
+INPUT .\figs\meter-24.png
+INPUT .\figs\meter-24.png
+INPUT .\figs\meter-24.png
+INPUT .\figs\meter-24.png
+INPUT .\figs\meter-24.png
+INPUT .\figs\meter-24.png
+INPUT .\figs\meter-25.png
+INPUT .\figs\meter-25.png
+INPUT .\figs\meter-25.png
+INPUT .\figs\meter-25.png
+INPUT .\figs\meter-25.png
+INPUT .\figs\meter-25.png
+INPUT .\figs\meter-25.png
+INPUT .\figs\meter-26.png
+INPUT .\figs\meter-26.png
+INPUT .\figs\meter-26.png
+INPUT .\figs\meter-26.png
+INPUT .\figs\meter-26.png
+INPUT .\figs\meter-26.png
+INPUT .\figs\meter-26.png
+INPUT .\figs\meter-27.png
+INPUT .\figs\meter-27.png
+INPUT .\figs\meter-27.png
+INPUT .\figs\meter-28.png
+INPUT .\figs\meter-28.png
+INPUT .\figs\meter-28.png
+INPUT .\figs\meter-28.png
+INPUT .\figs\meter-28.png
+INPUT .\figs\meter-28.png
+INPUT .\figs\meter-28.png
+INPUT .\figs\meter-29.png
+INPUT .\figs\meter-29.png
+INPUT .\figs\meter-29.png
+INPUT .\figs\meter-29.png
+INPUT .\figs\meter-29.png
+INPUT .\figs\meter-29.png
+INPUT .\figs\meter-29.png
+INPUT .\figs\meter-30.png
+INPUT .\figs\meter-30.png
+INPUT .\figs\meter-30.png
+INPUT .\figs\meter-30.png
+INPUT .\figs\meter-30.png
+INPUT .\figs\meter-30.png
+INPUT .\figs\meter-30.png
+INPUT .\figs\meter-31.png
+INPUT .\figs\meter-31.png
+INPUT .\figs\meter-31.png
+INPUT .\figs\meter-31.png
+INPUT .\figs\meter-31.png
+INPUT .\figs\meter-31.png
+INPUT .\figs\meter-31.png
+INPUT .\figs\meter-32.png
+INPUT .\figs\meter-32.png
+INPUT .\figs\meter-32.png
+INPUT .\figs\meter-32.png
+INPUT .\figs\meter-32.png
+INPUT .\figs\meter-32.png
+INPUT .\figs\meter-32.png
+INPUT .\figs\meter-33.png
+INPUT .\figs\meter-33.png
+INPUT .\figs\meter-33.png
+INPUT .\figs\meter-33.png
+INPUT .\figs\meter-33.png
+INPUT .\figs\meter-33.png
+INPUT .\figs\meter-33.png
+INPUT .\figs\meter-34.png
+INPUT .\figs\meter-34.png
+INPUT .\figs\meter-34.png
+INPUT .\figs\meter-34.png
+INPUT .\figs\meter-34.png
+INPUT .\figs\meter-34.png
+INPUT .\figs\meter-34.png
+INPUT .\figs\meter-35.png
+INPUT .\figs\meter-35.png
+INPUT .\figs\meter-35.png
+INPUT .\figs\meter-35.png
+INPUT .\figs\meter-35.png
+INPUT .\figs\meter-35.png
+INPUT .\figs\meter-35.png
+INPUT .\figs\meter-36.png
+INPUT .\figs\meter-36.png
+INPUT .\figs\meter-36.png
+INPUT .\figs\meter-36.png
+INPUT .\figs\meter-36.png
+INPUT .\figs\meter-36.png
+INPUT .\figs\meter-36.png
+INPUT .\figs\meter-37.png
+INPUT .\figs\meter-37.png
+INPUT .\figs\meter-37.png
+INPUT .\figs\meter-37.png
+INPUT .\figs\meter-37.png
+INPUT .\figs\meter-37.png
+INPUT .\figs\meter-37.png
+INPUT .\figs\meter-38.png
+INPUT .\figs\meter-38.png
+INPUT .\figs\meter-38.png
+INPUT .\figs\meter-39.png
+INPUT .\figs\meter-39.png
+INPUT .\figs\meter-39.png
+INPUT .\figs\meter-39.png
+INPUT .\figs\meter-39.png
+INPUT .\figs\meter-39.png
+INPUT .\figs\meter-39.png
+INPUT .\figs\meter-40.png
+INPUT .\figs\meter-40.png
+INPUT .\figs\meter-40.png
+INPUT .\figs\meter-40.png
+INPUT .\figs\meter-40.png
+INPUT .\figs\meter-40.png
+INPUT .\figs\meter-40.png
+INPUT .\figs\meter-41.png
+INPUT .\figs\meter-41.png
+INPUT .\figs\meter-41.png
+INPUT .\figs\meter-41.png
+INPUT .\figs\meter-41.png
+INPUT .\figs\meter-41.png
+INPUT .\figs\meter-41.png
+INPUT .\figs\meter-42.png
+INPUT .\figs\meter-42.png
+INPUT .\figs\meter-42.png
+INPUT .\figs\meter-42.png
+INPUT .\figs\meter-42.png
+INPUT .\figs\meter-42.png
+INPUT .\figs\meter-42.png
+INPUT .\figs\meter-43.png
+INPUT .\figs\meter-43.png
+INPUT .\figs\meter-43.png
+INPUT .\figs\meter-43.png
+INPUT .\figs\meter-43.png
+INPUT .\figs\meter-43.png
+INPUT .\figs\meter-43.png
+INPUT .\figs\meter-44.png
+INPUT .\figs\meter-44.png
+INPUT .\figs\meter-44.png
+INPUT .\figs\meter-44.png
+INPUT .\figs\meter-44.png
+INPUT .\figs\meter-44.png
+INPUT .\figs\meter-44.png
+INPUT .\figs\meter-45.png
+INPUT .\figs\meter-45.png
+INPUT .\figs\meter-45.png
+INPUT .\figs\meter-45.png
+INPUT .\figs\meter-45.png
+INPUT .\figs\meter-45.png
+INPUT .\figs\meter-45.png
+INPUT .\figs\meter-46.png
+INPUT .\figs\meter-46.png
+INPUT .\figs\meter-46.png
+INPUT .\figs\meter-46.png
+INPUT .\figs\meter-46.png
+INPUT .\figs\meter-46.png
+INPUT .\figs\meter-46.png
+INPUT .\figs\meter-47.png
+INPUT .\figs\meter-47.png
+INPUT .\figs\meter-47.png
+INPUT .\figs\meter-47.png
+INPUT .\figs\meter-47.png
+INPUT .\figs\meter-47.png
+INPUT .\figs\meter-47.png
+INPUT .\figs\meter-48.png
+INPUT .\figs\meter-48.png
+INPUT .\figs\meter-48.png
+INPUT .\figs\meter-48.png
+INPUT .\figs\meter-48.png
+INPUT .\figs\meter-48.png
+INPUT .\figs\meter-48.png
+INPUT .\figs\meter-49.png
+INPUT .\figs\meter-49.png
+INPUT .\figs\meter-49.png
+INPUT .\figs\meter-50.png
+INPUT .\figs\meter-50.png
+INPUT .\figs\meter-50.png
+INPUT .\figs\meter-50.png
+INPUT .\figs\meter-50.png
+INPUT .\figs\meter-50.png
+INPUT .\figs\meter-50.png
+INPUT .\figs\meter-51.png
+INPUT .\figs\meter-51.png
+INPUT .\figs\meter-51.png
+INPUT .\figs\meter-51.png
+INPUT .\figs\meter-51.png
+INPUT .\figs\meter-51.png
+INPUT .\figs\meter-51.png
+INPUT .\figs\meter-52.png
+INPUT .\figs\meter-52.png
+INPUT .\figs\meter-52.png
+INPUT .\figs\meter-52.png
+INPUT .\figs\meter-52.png
+INPUT .\figs\meter-52.png
+INPUT .\figs\meter-52.png
+INPUT .\figs\meter-53.png
+INPUT .\figs\meter-53.png
+INPUT .\figs\meter-53.png
+INPUT .\figs\meter-53.png
+INPUT .\figs\meter-53.png
+INPUT .\figs\meter-53.png
+INPUT .\figs\meter-53.png
+INPUT .\figs\meter-54.png
+INPUT .\figs\meter-54.png
+INPUT .\figs\meter-54.png
+INPUT .\figs\meter-54.png
+INPUT .\figs\meter-54.png
+INPUT .\figs\meter-54.png
+INPUT .\figs\meter-54.png
+INPUT .\figs\meter-55.png
+INPUT .\figs\meter-55.png
+INPUT .\figs\meter-55.png
+INPUT .\figs\meter-55.png
+INPUT .\figs\meter-55.png
+INPUT .\figs\meter-55.png
+INPUT .\figs\meter-55.png
+INPUT .\figs\meter-56.png
+INPUT .\figs\meter-56.png
+INPUT .\figs\meter-56.png
+INPUT .\figs\meter-56.png
+INPUT .\figs\meter-56.png
+INPUT .\figs\meter-56.png
+INPUT .\figs\meter-56.png
+INPUT .\figs\meter-57.png
+INPUT .\figs\meter-57.png
+INPUT .\figs\meter-57.png
+INPUT .\figs\meter-57.png
+INPUT .\figs\meter-57.png
+INPUT .\figs\meter-57.png
+INPUT .\figs\meter-57.png
+INPUT .\figs\meter-58.png
+INPUT .\figs\meter-58.png
+INPUT .\figs\meter-58.png
+INPUT .\figs\meter-58.png
+INPUT .\figs\meter-58.png
+INPUT .\figs\meter-58.png
+INPUT .\figs\meter-58.png
+INPUT .\figs\meter-59.png
+INPUT .\figs\meter-59.png
+INPUT .\figs\meter-59.png
+INPUT .\figs\meter-59.png
+INPUT .\figs\meter-59.png
+INPUT .\figs\meter-59.png
+INPUT .\figs\meter-59.png
+INPUT .\figs\meter-60.png
+INPUT .\figs\meter-60.png
+INPUT .\figs\meter-60.png
+INPUT .\figs\meter-61.png
+INPUT .\figs\meter-61.png
+INPUT .\figs\meter-61.png
+INPUT .\figs\meter-61.png
+INPUT .\figs\meter-61.png
+INPUT .\figs\meter-61.png
+INPUT .\figs\meter-61.png
+INPUT .\figs\meter-62.png
+INPUT .\figs\meter-62.png
+INPUT .\figs\meter-62.png
+INPUT .\figs\meter-62.png
+INPUT .\figs\meter-62.png
+INPUT .\figs\meter-62.png
+INPUT .\figs\meter-62.png
+INPUT .\figs\meter-63.png
+INPUT .\figs\meter-63.png
+INPUT .\figs\meter-63.png
+INPUT .\figs\meter-63.png
+INPUT .\figs\meter-63.png
+INPUT .\figs\meter-63.png
+INPUT .\figs\meter-63.png
+INPUT .\figs\meter-64.png
+INPUT .\figs\meter-64.png
+INPUT .\figs\meter-64.png
+INPUT .\figs\meter-64.png
+INPUT .\figs\meter-64.png
+INPUT .\figs\meter-64.png
+INPUT .\figs\meter-64.png
+INPUT .\figs\meter-65.png
+INPUT .\figs\meter-65.png
+INPUT .\figs\meter-65.png
+INPUT .\figs\meter-65.png
+INPUT .\figs\meter-65.png
+INPUT .\figs\meter-65.png
+INPUT .\figs\meter-65.png
+INPUT .\figs\meter-66.png
+INPUT .\figs\meter-66.png
+INPUT .\figs\meter-66.png
+INPUT .\figs\meter-66.png
+INPUT .\figs\meter-66.png
+INPUT .\figs\meter-66.png
+INPUT .\figs\meter-66.png
+INPUT .\figs\meter-67.png
+INPUT .\figs\meter-67.png
+INPUT .\figs\meter-67.png
+INPUT .\figs\meter-67.png
+INPUT .\figs\meter-67.png
+INPUT .\figs\meter-67.png
+INPUT .\figs\meter-67.png
+INPUT .\figs\meter-68.png
+INPUT .\figs\meter-68.png
+INPUT .\figs\meter-68.png
+INPUT .\figs\meter-68.png
+INPUT .\figs\meter-68.png
+INPUT .\figs\meter-68.png
+INPUT .\figs\meter-68.png
+INPUT .\figs\meter-69.png
+INPUT .\figs\meter-69.png
+INPUT .\figs\meter-69.png
+INPUT .\figs\meter-69.png
+INPUT .\figs\meter-69.png
+INPUT .\figs\meter-69.png
+INPUT .\figs\meter-69.png
+INPUT .\figs\meter-70.png
+INPUT .\figs\meter-70.png
+INPUT .\figs\meter-70.png
+INPUT .\figs\meter-70.png
+INPUT .\figs\meter-70.png
+INPUT .\figs\meter-70.png
+INPUT .\figs\meter-70.png
+INPUT .\figs\meter-71.png
+INPUT .\figs\meter-71.png
+INPUT .\figs\meter-71.png
+INPUT .\figs\meter-72.png
+INPUT .\figs\meter-72.png
+INPUT .\figs\meter-72.png
+INPUT .\figs\meter-72.png
+INPUT .\figs\meter-72.png
+INPUT .\figs\meter-72.png
+INPUT .\figs\meter-72.png
+INPUT .\figs\meter-73.png
+INPUT .\figs\meter-73.png
+INPUT .\figs\meter-73.png
+INPUT .\figs\meter-73.png
+INPUT .\figs\meter-73.png
+INPUT .\figs\meter-73.png
+INPUT .\figs\meter-73.png
+INPUT .\figs\meter-74.png
+INPUT .\figs\meter-74.png
+INPUT .\figs\meter-74.png
+INPUT .\figs\meter-74.png
+INPUT .\figs\meter-74.png
+INPUT .\figs\meter-74.png
+INPUT .\figs\meter-74.png
+INPUT .\figs\meter-75.png
+INPUT .\figs\meter-75.png
+INPUT .\figs\meter-75.png
+INPUT .\figs\meter-75.png
+INPUT .\figs\meter-75.png
+INPUT .\figs\meter-75.png
+INPUT .\figs\meter-75.png
+INPUT .\figs\meter-76.png
+INPUT .\figs\meter-76.png
+INPUT .\figs\meter-76.png
+INPUT .\figs\meter-76.png
+INPUT .\figs\meter-76.png
+INPUT .\figs\meter-76.png
+INPUT .\figs\meter-76.png
+INPUT .\figs\meter-77.png
+INPUT .\figs\meter-77.png
+INPUT .\figs\meter-77.png
+INPUT .\figs\meter-77.png
+INPUT .\figs\meter-77.png
+INPUT .\figs\meter-77.png
+INPUT .\figs\meter-77.png
+INPUT .\figs\meter-78.png
+INPUT .\figs\meter-78.png
+INPUT .\figs\meter-78.png
+INPUT .\figs\meter-78.png
+INPUT .\figs\meter-78.png
+INPUT .\figs\meter-78.png
+INPUT .\figs\meter-78.png
+INPUT .\figs\meter-79.png
+INPUT .\figs\meter-79.png
+INPUT .\figs\meter-79.png
+INPUT .\figs\meter-79.png
+INPUT .\figs\meter-79.png
+INPUT .\figs\meter-79.png
+INPUT .\figs\meter-79.png
+INPUT .\figs\meter-80.png
+INPUT .\figs\meter-80.png
+INPUT .\figs\meter-80.png
+INPUT .\figs\meter-80.png
+INPUT .\figs\meter-80.png
+INPUT .\figs\meter-80.png
+INPUT .\figs\meter-80.png
+INPUT .\figs\meter-81.png
+INPUT .\figs\meter-81.png
+INPUT .\figs\meter-81.png
+INPUT .\figs\meter-81.png
+INPUT .\figs\meter-81.png
+INPUT .\figs\meter-81.png
+INPUT .\figs\meter-81.png
+INPUT .\figs\meter-82.png
+INPUT .\figs\meter-82.png
+INPUT .\figs\meter-82.png
+INPUT .\figs\meter-83.png
+INPUT .\figs\meter-83.png
+INPUT .\figs\meter-83.png
+INPUT .\figs\meter-83.png
+INPUT .\figs\meter-83.png
+INPUT .\figs\meter-83.png
+INPUT .\figs\meter-83.png
+INPUT .\figs\meter-84.png
+INPUT .\figs\meter-84.png
+INPUT .\figs\meter-84.png
+INPUT .\figs\meter-84.png
+INPUT .\figs\meter-84.png
+INPUT .\figs\meter-84.png
+INPUT .\figs\meter-84.png
+INPUT .\figs\meter-85.png
+INPUT .\figs\meter-85.png
+INPUT .\figs\meter-85.png
+INPUT .\figs\meter-85.png
+INPUT .\figs\meter-85.png
+INPUT .\figs\meter-85.png
+INPUT .\figs\meter-85.png
+INPUT .\figs\meter-86.png
+INPUT .\figs\meter-86.png
+INPUT .\figs\meter-86.png
+INPUT .\figs\meter-86.png
+INPUT .\figs\meter-86.png
+INPUT .\figs\meter-86.png
+INPUT .\figs\meter-86.png
+INPUT .\figs\meter-87.png
+INPUT .\figs\meter-87.png
+INPUT .\figs\meter-87.png
+INPUT .\figs\meter-87.png
+INPUT .\figs\meter-87.png
+INPUT .\figs\meter-87.png
+INPUT .\figs\meter-87.png
+INPUT .\figs\meter-88.png
+INPUT .\figs\meter-88.png
+INPUT .\figs\meter-88.png
+INPUT .\figs\meter-88.png
+INPUT .\figs\meter-88.png
+INPUT .\figs\meter-88.png
+INPUT .\figs\meter-88.png
+INPUT .\figs\meter-89.png
+INPUT .\figs\meter-89.png
+INPUT .\figs\meter-89.png
+INPUT .\figs\meter-89.png
+INPUT .\figs\meter-89.png
+INPUT .\figs\meter-89.png
+INPUT .\figs\meter-89.png
+INPUT .\figs\meter-90.png
+INPUT .\figs\meter-90.png
+INPUT .\figs\meter-90.png
+INPUT .\figs\meter-90.png
+INPUT .\figs\meter-90.png
+INPUT .\figs\meter-90.png
+INPUT .\figs\meter-90.png
+INPUT .\figs\meter-91.png
+INPUT .\figs\meter-91.png
+INPUT .\figs\meter-91.png
+INPUT .\figs\meter-91.png
+INPUT .\figs\meter-91.png
+INPUT .\figs\meter-91.png
+INPUT .\figs\meter-91.png
+INPUT .\figs\meter-92.png
+INPUT .\figs\meter-92.png
+INPUT .\figs\meter-92.png
+INPUT .\figs\meter-92.png
+INPUT .\figs\meter-92.png
+INPUT .\figs\meter-92.png
+INPUT .\figs\meter-92.png
+INPUT .\figs\meter-93.png
+INPUT .\figs\meter-93.png
+INPUT .\figs\meter-93.png
+INPUT .\figs\meter-94.png
+INPUT .\figs\meter-94.png
+INPUT .\figs\meter-94.png
+INPUT .\figs\meter-94.png
+INPUT .\figs\meter-94.png
+INPUT .\figs\meter-94.png
+INPUT .\figs\meter-94.png
+INPUT .\figs\meter-95.png
+INPUT .\figs\meter-95.png
+INPUT .\figs\meter-95.png
+INPUT .\figs\meter-95.png
+INPUT .\figs\meter-95.png
+INPUT .\figs\meter-95.png
+INPUT .\figs\meter-95.png
+INPUT .\figs\meter-96.png
+INPUT .\figs\meter-96.png
+INPUT .\figs\meter-96.png
+INPUT .\figs\meter-96.png
+INPUT .\figs\meter-96.png
+INPUT .\figs\meter-96.png
+INPUT .\figs\meter-96.png
+INPUT .\figs\meter-97.png
+INPUT .\figs\meter-97.png
+INPUT .\figs\meter-97.png
+INPUT .\figs\meter-97.png
+INPUT .\figs\meter-97.png
+INPUT .\figs\meter-97.png
+INPUT .\figs\meter-97.png
+INPUT .\figs\meter-98.png
+INPUT .\figs\meter-98.png
+INPUT .\figs\meter-98.png
+INPUT .\figs\meter-98.png
+INPUT .\figs\meter-98.png
+INPUT .\figs\meter-98.png
+INPUT .\figs\meter-98.png
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmr8.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmr6.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmssi10.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmssbx10.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmss12.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmssbx10.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmssbx10.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\vf\public\sansmathaccent\mathkerncmssxi10.vf
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\jknappen\ec\ecso1000.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmr9.tfm
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmssbx10.tfm
+INPUT .\figure\Bayshore Freeway_Details.png
+INPUT .\figure\Bayshore Freeway_Details.png
+INPUT .\figure\Bayshore Freeway_Details.png
+INPUT .\figure\Bayshore Freeway_Details.png
+INPUT .\figure\Bayshore Freeway_Details.png
+INPUT .\figure\Bayshore Freeway_Details.png
+INPUT .\figure\Bayshore Freeway_Details.png
+INPUT .\figure\I40_Freeway_Details_ADJUSTED.png
+INPUT .\figure\I40_Freeway_Details_ADJUSTED.png
+INPUT .\figure\I40_Freeway_Details_ADJUSTED.png
+INPUT .\figure\I40_Freeway_Details_ADJUSTED.png
+INPUT .\figure\I40_Freeway_Details_ADJUSTED.png
+INPUT .\figure\I40_Freeway_Details_ADJUSTED.png
+INPUT .\figure\I40_Freeway_Details_ADJUSTED.png
+INPUT .\figure\MainlineDemand.png
+INPUT .\figure\MainlineDemand.png
+INPUT .\figure\MainlineDemand.png
+INPUT .\figure\MainlineDemand.png
+INPUT .\figure\MainlineDemand.png
+INPUT .\figure\MainlineDemand.png
+INPUT .\figure\MainlineDemand.png
+INPUT .\figure\ONR_demand.png
+INPUT .\figure\ONR_demand.png
+INPUT .\figure\ONR_demand.png
+INPUT .\figure\ONR_demand.png
+INPUT .\figure\ONR_demand.png
+INPUT .\figure\ONR_demand.png
+INPUT .\figure\ONR_demand.png
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmss17.tfm
+OUTPUT slides2.nav
+OUTPUT slides2.toc
+OUTPUT slides2.snm
+INPUT slides2.aux
+INPUT .\slides2.out
+INPUT .\slides2.out
+INPUT C:\Users\Simanta Barman\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi657\ecso1000.pk
+INPUT C:\Users\Simanta Barman\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi657\ecso1000.pk
+INPUT C:\Users\Simanta Barman\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\tcss0900.pk
+INPUT C:\Users\Simanta Barman\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\tcss0900.pk
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmex10.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmex10.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cmextra\cmex9.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cmextra\cmex9.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmmi10.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmmi10.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmmi8.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmmi8.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmmi9.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmmi9.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmmib10.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmmib10.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmr10.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmr10.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmr6.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmr6.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmr7.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmr7.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmr8.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmr8.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmss10.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmss10.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmss12.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmss12.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmss17.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmss17.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmss8.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmss8.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmss9.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmss9.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmssbx10.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmssbx10.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmssi10.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmssi10.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmssi8.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmssi8.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmssi9.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmssi9.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmsy10.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmsy10.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmsy5.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmsy5.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmsy6.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmsy6.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmsy7.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmsy7.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmsy8.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmsy8.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmsy9.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmsy9.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmtt8.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\cm\cmtt8.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\symbols\msam10.pfb
+INPUT C:\Users\Simanta Barman\AppData\Local\Programs\MiKTeX\fonts\type1\public\amsfonts\symbols\msam10.pfb
